@@ -19,7 +19,7 @@ _Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, S
 #### Encyclopedia of Graphs
 
 * http://atlas.gregas.eu/
-* (Their list of other resources)[http://atlas.gregas.eu/sources]
+* [Their list of other resources](http://atlas.gregas.eu/sources)
 
 
 #### FindStat (The Combinatorial Statistic Finder)

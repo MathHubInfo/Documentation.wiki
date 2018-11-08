@@ -90,6 +90,13 @@ http://www.dr-mikes-maths.com/sporpolys/
 _Michael Hartley_
 
 
+#### Some Lists of finite Structures
+
+http://www1.chapman.edu/~jipsen/finitestructures.html
+
+_[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
+
+
 #### Strongly Regular Graphs on at most 64 vertices
 
 http://www.maths.gla.ac.uk/~es/srgraphs.php
@@ -132,13 +139,6 @@ collected by _[Alex Konovalov](https://github.com/alex-konovalov)_
 #### DiscreteZOO
 
 https://github.com/DiscreteZOO/DiscreteZOO-overview/issues
-
-
-#### Some Lists of finite Structures
-
-http://www1.chapman.edu/~jipsen/finitestructures.html
-
-collected by _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
 
 
 ### Data in Software Packages

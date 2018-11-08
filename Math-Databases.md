@@ -2,6 +2,8 @@ This is a growing catalogue of collections of mathematical objects (possibly in 
 
 Possibly more could be found on [EUDAT](https://b2share.eudat.eu/).
 
+There is also a relevant MathOverflow thread on [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)
+
 # Catalogue
 
 ## Databases
@@ -28,6 +30,13 @@ http://www.lmfdb.org/
 _The LMFDB Collaboration_
 
 
+#### The On-Line Encyclopedia of Integer Sequences
+
+https://oeis.org/
+
+Maintained by _The OEIS Foundation_ Inc
+
+
 #### QaoS - Querying Algebraic Objects System
 
 http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
@@ -37,21 +46,7 @@ _Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
 
 ## Collections
 
-### Websites
-
-
-#### Atlas of primitive geometries of rank 2 for sporadic groups
-
-https://data.adam-journal.eu/apg/
-
-_Dimitri Leemans and Bernardo Rodrigues_
-
-
-#### The Atlas of Small Regular Polytopes
-
-http://www.abstract-polytopes.com/atlas/index.html
-
-_Michael Hartley_
+### Collections of abstract polytopes
 
 
 #### An Atlas of Polytopes for Small Almost Simple Groups
@@ -59,6 +54,83 @@ _Michael Hartley_
 https://www.math.auckland.ac.nz/~dleemans/polytopes/
 
 _Laurence Vauthier and Dimitri Leemans_
+
+
+#### An Atlas of Small Regular Abstract Polytopes
+
+http://www.abstract-polytopes.com/atlas/
+
+_Michael Hartley_
+
+
+#### An atlas of abstract regular polytopes for small groups
+
+http://www.researchgate.net/publication/226156690_An_atlas_of_abstract_regular_polytopes_for_small_groups
+
+_Dimitri Leemans_
+
+
+#### Polytopes Derived from Sporadic Simple Groups
+
+http://www.dr-mikes-maths.com/sporpolys/
+
+_Michael Hartley_
+
+
+#### Two atlases of abstract chiral polytopes for small groups
+
+* http://www.abstract-polytopes.com/chiral/
+* https://www.math.auckland.ac.nz/~dleemans/CHIRAL/
+
+_Michael Hartley, Isabel Hubard, and Dimitri Leemans
+
+
+### Collections of lattices
+
+
+#### An atlas of subgroup lattices of finite almost simple groups
+
+http://homepages.ulb.ac.be/~dleemans/atlaslat/
+
+_Thomas Connor and Dimitri Leemans_
+
+
+#### The unlabeled lattices on <=15 nodes
+
+http://www.shsu.edu/mem037/Lattices.html
+
+_Martin Malandro_
+
+
+#### Other lattice collections
+* Some [lists](#Jipsen) by Peter Jipsen
+
+
+### Collections of graphs
+
+
+#### Parameters of Strongly Regular Graphs
+
+https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
+
+_Andries Brouwer_
+
+
+#### Strongly Regular Graphs on at most 64 vertices
+
+http://www.maths.gla.ac.uk/~es/srgraphs.php
+
+_Ted Spence_
+
+
+### Other collections
+
+
+#### Atlas of primitive geometries of rank 2 for sporadic groups
+
+https://data.adam-journal.eu/apg/
+
+_Dimitri Leemans and Bernardo Rodrigues_
 
 
 #### Classification of association schemes with small vertices
@@ -76,39 +148,11 @@ _Bill Allombert and Igor Schein_. Group data taken from GAP and the SMALL GROUPS
 Bettina Eick, and Eamonn O'Brien_. 
 
 
-#### Parameters of Strongly Regular Graphs
-
-https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
-
-_Andries Brouwer_
-
-
-#### Polytopes Derived from Sporadic Simple Groups
-
-http://www.dr-mikes-maths.com/sporpolys/
-
-_Michael Hartley_
-
-
-#### Some Lists of finite Structures
+#### Some <a name="Jipsen">Lists</a> of finite Structures
 
 http://www1.chapman.edu/~jipsen/finitestructures.html
 
 _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
-
-
-#### Strongly Regular Graphs on at most 64 vertices
-
-http://www.maths.gla.ac.uk/~es/srgraphs.php
-
-_Ted Spence_
-
-
-#### The unlabeled lattices on <=15 nodes
-
-http://www.shsu.edu/mem037/Lattices.html
-
-_Martin Malandro_
 
 
 ### EUDATA

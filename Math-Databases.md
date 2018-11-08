@@ -16,11 +16,23 @@ http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/F22/
 _Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, Simon Norton, Simon Nickerson, Steve Linton, John Bray, and Rachel Abbott_
 
 
+#### Encyclopedia of Graphs
+
+* http://atlas.gregas.eu/
+* (Their list of other resources)[http://atlas.gregas.eu/sources]
+
+
 #### FindStat (The Combinatorial Statistic Finder)
 
 http://www.findstat.org/
 
 _[Contributors](http://www.findstat.org/Contributors)_
+
+
+#### The House of Graphs
+
+* https://hog.grinvin.org/
+* (Lists of graphs)[https://hog.grinvin.org/MetaDirectory.action]
 
 
 #### LMFDB, the database of L-functions, modular forms, and related objects
@@ -107,6 +119,18 @@ _Martin Malandro_
 
 
 ### Collections of graphs
+
+
+#### An Atlas of Graphs
+
+a book by _Read and Wilson_
+
+
+#### A Database of Graphs in Combinatorica Format
+
+http://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
+
+_Sriram Pemmaraju and Steven Skiena_
 
 
 #### Parameters of Strongly Regular Graphs

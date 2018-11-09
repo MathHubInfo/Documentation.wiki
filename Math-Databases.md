@@ -135,7 +135,7 @@ _Martin Malandro_
 
 
 #### 3. Other lattice collections
-* Some [lists](#Jipsen) by Peter Jipsen
+1. Some [lists](#Jipsen) by Peter Jipsen
 
 
 ### <a name="Graphs">Collections of graphs</a>
@@ -174,11 +174,11 @@ http://www.maths.gla.ac.uk/~es/srgraphs.php
 _Ted Spence_
 
 
-#### 3. Other graph collections
-* [Lists](#Conder) of symmetric graphs and semi-symmetric graphs by Marston Conder
-* [Lists](#McKay) of graphs by Brendan McKay
-* [Lists](#Potocnik) of graphs of a prescribed symmetry type and valence by Primož Potočnik
-* [Lists](#Royle) of graphs by Gordon Royle
+#### 6. Other graph collections
+1. [Lists](#Conder) of symmetric graphs and semi-symmetric graphs by Marston Conder
+2. [Lists](#McKay) of graphs by Brendan McKay
+3. [Lists](#Potocnik) of graphs of a prescribed symmetry type and valence by Primož Potočnik
+4. [Lists](#Royle) of graphs by Gordon Royle
 
 
 ### <a name="Other">Other collections</a>

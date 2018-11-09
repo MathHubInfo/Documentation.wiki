@@ -71,6 +71,13 @@ http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 _Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
 
 
+#### 8. Small Graph Database
+
+https://jasongrout.org/graph_database
+
+_Jason Grout_
+
+
 ## <a name="Collections">Collections</a>
 
 ### <a name="AbstractPolytopes">Collections of abstract polytopes</a>
@@ -155,7 +162,14 @@ https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
 _Andries Brouwer_
 
 
-#### 4. Strongly Regular Graphs on at most 64 vertices
+#### 4. Regular Graphs
+
+http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
+
+_Markus Meringer_
+
+
+#### 5. Strongly Regular Graphs on at most 64 vertices
 
 http://www.maths.gla.ac.uk/~es/srgraphs.php
 
@@ -179,7 +193,42 @@ http://math.shinshu-u.ac.jp/~hanaki/as/
 _Izumi Miyamoto and Akihide Hanaki_
 
 
-#### 3. A database of Galois polynomials
+#### 3. Lists of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
+
+https://www.math.auckland.ac.nz/~conder/
+
+_Marston Conder_
+
+
+#### 4. Several lists of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
+
+https://www.fmf.uni-lj.si/~potocnik/work.htm
+
+_Primož Potočnik_
+
+
+#### 5. Combinatorial Catalogues
+
+http://staffhome.ecm.uwa.edu.au/~00013890/data.html
+
+_Gordon Royle_
+
+
+#### 6. Combinatorial Data
+
+http://users.cecs.anu.edu.au/~bdm/data/
+
+_Brendan McKay_
+
+
+#### 7. Combinatorial Data
+
+http://users.monash.edu.au/~iwanless/data/
+
+_Ian Wanless_
+
+
+#### 8. A database of Galois polynomials
 
 http://pari.math.u-bordeaux.fr/galpol/
 
@@ -187,7 +236,7 @@ _Bill Allombert and Igor Schein_. Group data taken from GAP and the SMALL GROUPS
 Bettina Eick, and Eamonn O'Brien_. 
 
 
-#### 4. Some <a name="Jipsen">Lists</a> of finite Structures
+#### 9. Some <a name="Jipsen">Lists</a> of finite Structures
 
 http://www1.chapman.edu/~jipsen/finitestructures.html
 

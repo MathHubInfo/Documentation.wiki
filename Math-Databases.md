@@ -174,6 +174,13 @@ http://www.maths.gla.ac.uk/~es/srgraphs.php
 _Ted Spence_
 
 
+#### 3. Other graph collections
+* [Lists](#Conder) of symmetric graphs and semi-symmetric graphs by Marston Conder
+* [Lists](#McKay) of graphs by Brendan McKay
+* [Lists](#Potocnik) of graphs of a prescribed symmetry type and valence by Primož Potočnik
+* [Lists](#Royle) of graphs by Gordon Royle
+
+
 ### <a name="Other">Other collections</a>
 
 
@@ -191,28 +198,28 @@ http://math.shinshu-u.ac.jp/~hanaki/as/
 _Izumi Miyamoto and Akihide Hanaki_
 
 
-#### 3. Lists of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
+#### 3. <a name="Conder">Lists</a> of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
 
 https://www.math.auckland.ac.nz/~conder/
 
 _Marston Conder_
 
 
-#### 4. Several lists of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
+#### 4. Several <a name="Potocnik">lists</a> of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
 
 https://www.fmf.uni-lj.si/~potocnik/work.htm
 
 _Primož Potočnik_
 
 
-#### 5. Combinatorial Catalogues
+#### 5. Combinatorial <a name="Royle">Catalogues</a>
 
 http://staffhome.ecm.uwa.edu.au/~00013890/data.html
 
 _Gordon Royle_
 
 
-#### 6. Combinatorial Data
+#### 6. Combinatorial <a name="McKay">Data</a>
 
 http://users.cecs.anu.edu.au/~bdm/data/
 

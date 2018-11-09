@@ -16,7 +16,7 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 * [Collections of lattices](#Lattices)
 * [Collections of graphs](#Graphs)
 * [Other collections](#Other)
-* [EUDATA](#EUDATA)
+* [EUDAT](#EUDAT)
 
 #### [Lists](Lists)
 
@@ -194,7 +194,7 @@ http://www1.chapman.edu/~jipsen/finitestructures.html
 _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
 
 
-### <a name="EUDATA">EUDATA</a>
+### <a name="EUDAT">EUDAT</a>
 
 
 #### 1. Lists of finite lattices in four families stored in xz-compressed digraph6 format

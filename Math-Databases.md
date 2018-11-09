@@ -6,19 +6,22 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 
 # Catalogue
 
-## Overview
+## Index
 
-### Databases
+#### [Databases](#Databases)
 
-### Collections
+#### [Collections](#Collections)
 
-* Collections of abstract polytopes
-* Collections of lattices
-* Collections of graphs
-* Other collections
+* [Collections of abstract polytopes](#AbstractPolytopes)
+* [Collections of lattices](#Lattices)
+* [Collections of graphs](#Graphs)
+* [Other collections](#Other)
+* [EUDATA](#EUDATA)
+
+#### [Lists](Lists)
 
 
-## Databases
+## <a name="Databases">Databases</a>
 
 
 #### 1. ATLAS of Finite Group Representations (Version 3)
@@ -68,9 +71,9 @@ http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 _Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
 
 
-## Collections
+## <a name="Collections">Collections</a>
 
-### Collections of abstract polytopes
+### <a name="AbstractPolytopes">Collections of abstract polytopes</a>
 
 
 #### 1. An Atlas of Polytopes for Small Almost Simple Groups
@@ -109,7 +112,7 @@ _Michael Hartley_
 _Michael Hartley, Isabel Hubard, and Dimitri Leemans_
 
 
-### Collections of lattices
+### <a name="Lattices">Collections of lattices</a>
 
 
 #### 1. An atlas of subgroup lattices of finite almost simple groups
@@ -130,7 +133,7 @@ _Martin Malandro_
 * Some [lists](#Jipsen) by Peter Jipsen
 
 
-### Collections of graphs
+### <a name="Graphs">Collections of graphs</a>
 
 
 #### 1. An Atlas of Graphs
@@ -159,7 +162,7 @@ http://www.maths.gla.ac.uk/~es/srgraphs.php
 _Ted Spence_
 
 
-### Other collections
+### <a name="Other">Other collections</a>
 
 
 #### 1. Atlas of primitive geometries of rank 2 for sporadic groups
@@ -191,7 +194,7 @@ http://www1.chapman.edu/~jipsen/finitestructures.html
 _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
 
 
-### EUDATA
+### <a name="EUDATA">EUDATA</a>
 
 
 #### 1. Lists of finite lattices in four families stored in xz-compressed digraph6 format
@@ -206,7 +209,7 @@ repository: https://b2share.eudat.eu/records/dbb096da4e364b5e9e37b982431f41de
 _Jukka Kohonen_
 
 
-## Lists of collections
+## <a name="Lists">Lists of collections</a>
 
 
 #### 1. Crowdsourcing project for the database of numbers of isomorphism types of finite groups

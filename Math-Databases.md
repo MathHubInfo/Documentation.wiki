@@ -33,8 +33,7 @@ _Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, S
 
 #### 2. Encyclopedia of Graphs
 
-* http://atlas.gregas.eu/
-* [Their list of other resources](http://atlas.gregas.eu/sources)
+http://atlas.gregas.eu/
 
 
 #### 3. FindStat (The Combinatorial Statistic Finder)
@@ -46,8 +45,7 @@ _[Contributors](http://www.findstat.org/Contributors)_
 
 #### 4. The House of Graphs
 
-* https://hog.grinvin.org/
-* (Lists of graphs)[https://hog.grinvin.org/MetaDirectory.action]
+https://hog.grinvin.org/
 
 
 #### 5. LMFDB, the database of L-functions, modular forms, and related objects
@@ -271,6 +269,16 @@ collected by _[Alex Konovalov](https://github.com/alex-konovalov)_
 #### 2. DiscreteZOO
 
 https://github.com/DiscreteZOO/DiscreteZOO-overview/issues
+
+
+#### 3. The Encyclopedia of Graphs
+
+http://atlas.gregas.eu/sources
+
+
+#### 4. House of Graphs
+
+https://hog.grinvin.org/MetaDirectory.action
 
 
 ### Data in Software Packages

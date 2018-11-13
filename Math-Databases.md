@@ -8,7 +8,7 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 
 ## Index
 
-#### [Databases](#Databases)
+#### [Databases and related projects](#Databases)
 
 #### [Collections](#Collections)
 
@@ -21,7 +21,7 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 #### [Lists](Lists)
 
 
-## <a name="Databases">Databases</a>
+## <a name="Databases">Databases and related projects</a>
 
 
 #### 1. ATLAS of Finite Group Representations (Version 3)
@@ -74,6 +74,11 @@ _Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
 https://jasongrout.org/graph_database
 
 _Jason Grout_
+
+
+#### 9. The SymbolicData Project
+
+https://symbolicdata.github.io/
 
 
 ## <a name="Collections">Collections</a>

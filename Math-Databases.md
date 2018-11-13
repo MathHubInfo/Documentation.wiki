@@ -298,6 +298,13 @@ http://atlas.gregas.eu/sources
 https://hog.grinvin.org/MetaDirectory.action
 
 
+#### 5. Semantic-aware Fingerprints of Symbolic Research Data
+
+https://link.springer.com/content/pdf/10.1007%2F978-3-319-42432-3_51.pdf
+
+Hans-Gert Gräbe
+
+
 ### Data in Software Packages
 
 

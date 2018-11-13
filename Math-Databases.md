@@ -4,9 +4,9 @@ Possibly more could be found on [EUDAT](https://b2share.eudat.eu/).
 
 There is also a relevant MathOverflow thread on [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)
 
-# Catalogue
-
 ## Index
+
+### Catalogue
 
 #### [Databases and related projects](#Databases)
 
@@ -19,6 +19,10 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 * [EUDAT](#EUDAT)
 
 #### [Lists](Lists)
+
+### [Collection features](#Features)
+
+# Catalogue
 
 
 ## <a name="Databases">Databases and related projects</a>
@@ -298,11 +302,21 @@ http://atlas.gregas.eu/sources
 https://hog.grinvin.org/MetaDirectory.action
 
 
-#### 5. Semantic-aware Fingerprints of Symbolic Research Data
+### <a name="Papers">Meta papers</a>
+
+
+#### 1. Fingerprint Databases for Theorems
+
+https://sites.math.washington.edu/~billey/papers/fingerprints.pdf
+
+_Sara Billey and Bridget Tenner_
+
+
+#### 2. Semantic-aware Fingerprints of Symbolic Research Data
 
 https://link.springer.com/content/pdf/10.1007%2F978-3-319-42432-3_51.pdf
 
-Hans-Gert Gräbe
+_Hans-Gert Gräbe_
 
 
 ### Data in Software Packages
@@ -313,3 +327,19 @@ http://magma.maths.usyd.edu.au/magma/download/db/
 
 #### 2. Overview of data libraries in GAP
 http://www.gap-system.org/Datalib/datalib.html
+
+
+
+# <a name="Features">Collection features, classification</a>
+
+## Fingerprints and related
+
+Most collections contain mathematical objects (encoded in some way), each object typically has some extra data.  What is the nature of these data and how do the collection's authors refer to it (i.e. data, invariants, properties, some kind of fingerprints)?  In particular, if the collection uses fingerprints, what is their nature?
+
+For fingerprinting resources, see the [papers](#Papers).
+
+
+## Querying
+
+What kind of querying does the collection support?  Do the queries only use the object data or do they look at the structure of encoded objects directly in some way?
+

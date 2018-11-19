@@ -26,6 +26,8 @@ It would make sense to look at MathOverflow posts with keywords such as [databas
 
 # Catalogue
 
+The catalogue is split into three sections: databases, collections and lists of databases/collections.  Both databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, a html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
+
 
 ## <a name="Databases">Databases and related projects</a>
 
@@ -333,6 +335,8 @@ http://www.gap-system.org/Datalib/datalib.html
 
 
 # <a name="Features">Collection features, classification</a>
+
+Some features to consider for databases:  query API, ...
 
 ## Fingerprints and related
 

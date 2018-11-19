@@ -6,6 +6,9 @@ There is also a relevant MathOverflow thread on [What are some early examples of
 
 It would make sense to look at MathOverflow posts with keywords such as [database](https://mathoverflow.net/search?q=database).
 
+Unsorted resources:
+* [Manifold atlas](http://www.map.mpim-bonn.mpg.de/Main_Page) (possibly contains a collection of manifolds?)
+
 ## Index
 
 ### Catalogue
@@ -216,42 +219,49 @@ http://math.shinshu-u.ac.jp/~hanaki/as/
 _Izumi Miyamoto and Akihide Hanaki_
 
 
-#### 3. <a name="Conder">Lists</a> of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
+#### 3. Encyclopedia of Quadri-Figures
+
+https://vim-adventures.com/
+
+_Chris van Tienhoven_
+
+
+#### 4. <a name="Conder">Lists</a> of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
 
 https://www.math.auckland.ac.nz/~conder/
 
 _Marston Conder_
 
 
-#### 4. Several <a name="Potocnik">lists</a> of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
+#### 5. Several <a name="Potocnik">lists</a> of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
 
 https://www.fmf.uni-lj.si/~potocnik/work.htm
 
 _Primož Potočnik_
 
 
-#### 5. Combinatorial <a name="Royle">Catalogues</a>
+#### 6. Combinatorial <a name="Royle">Catalogues</a>
 
 http://staffhome.ecm.uwa.edu.au/~00013890/data.html
 
 _Gordon Royle_
 
 
-#### 6. Combinatorial <a name="McKay">Data</a>
+#### 7. Combinatorial <a name="McKay">Data</a>
 
 http://users.cecs.anu.edu.au/~bdm/data/
 
 _Brendan McKay_
 
 
-#### 7. Combinatorial Data
+#### 8. Combinatorial Data
 
 http://users.monash.edu.au/~iwanless/data/
 
 _Ian Wanless_
 
 
-#### 8. A database of Galois polynomials
+#### 9. A database of Galois polynomials
 
 http://pari.math.u-bordeaux.fr/galpol/
 
@@ -259,7 +269,7 @@ _Bill Allombert and Igor Schein_. Group data taken from GAP and the SMALL GROUPS
 Bettina Eick, and Eamonn O'Brien_. 
 
 
-#### 9. Some <a name="Jipsen">Lists</a> of finite Structures
+#### 10. Some <a name="Jipsen">Lists</a> of finite Structures
 
 http://www1.chapman.edu/~jipsen/finitestructures.html
 

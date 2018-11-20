@@ -27,6 +27,8 @@ Unsorted resources:
 
 ### [Collection features](#Features)
 
+### [Survey related (other)](#Survey)
+
 # Catalogue
 
 The catalogue is split into three sections: databases, collections and lists of databases/collections.  Both databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, a html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
@@ -354,8 +356,13 @@ Most collections contain mathematical objects (encoded in some way), each object
 
 For fingerprinting resources, see the [papers](#Papers).
 
-
 ## Querying
 
 What kind of querying does the collection support?  Do the queries only use the object data or do they look at the structure of encoded objects directly in some way?
 
+
+# <a name="Survey">Survey related (other)</a>
+
+## Interview questions
+
+* Why do mathematicians construct of lists, catalogues, etc of mathematical objects?

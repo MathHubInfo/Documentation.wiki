@@ -1,7 +1,7 @@
 # MathHub Administration
 
 Here we document the workflows of [MathHub](http:/mathhub.info)
-administrators, i.e. users who have [rights to Mathhub admin](http://new.mathhub.info/admin).
+administrators, i.e. users who have [rights to Mathhub admin](http://mathhub.info/admin).
 
 ### 1\. Adding a new MathHub library
 

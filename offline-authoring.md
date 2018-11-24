@@ -1,4 +1,4 @@
-# MathHub Offline Authoring
+# MathHub Offline Authoring and Editing
 
 The offline authoring interface of MathHub.info relies on the
 [GIT](https://en.wikipedia.org/wiki/Git_%28software%29)-based revision

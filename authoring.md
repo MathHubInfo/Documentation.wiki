@@ -1,4 +1,8 @@
-# MathHub Authoring
+# MathHub Authoring and Editing
+
+All [MathHub.info](https://mathhub.info) content is versioned via
+[GIT](http://www.git-scm.org) on http://gl.mathhub.info using the GitLab
+repository/project manager.
 
 Authors can manage their [[flexiforms|FlexiForms]] either via
 the
@@ -11,4 +15,4 @@ the
 The online interface is intended for casual or in-place editing of
 [MathHub](https://MathHub.info) contents, while the offline workflow is for
 power-users. The two workflows are coordinated by GIT-based distribution facilities (see
-the [[MathHub architecture|architecture]] for a discussion.
+the [[MathHub architecture|architecture]] for a discussion).

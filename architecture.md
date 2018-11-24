@@ -1,7 +1,6 @@
 # MathHub Architecture
 
-[MathHub.info](.) is an instance of the [Planetary
-System](https://planetary.mathweb.org) specialized for handling
+[MathHub.info](http://mathhub.info) is a portal for handling
 flexiformal documents and active mathematical documents. It consists of
 the following parts:
 
@@ -21,15 +20,15 @@ basic administrative functionality.
 
 All MathHub content is stored in GIT repositories, that are managed in a special GitLab
 instance: <http://gl.mathhub.info>. The repositories are organized into
-[[libraries|libraries]] (usually for community-supported resources; MathHub may be
-imported from an external library for archiving) and [[user spaces|user-spaces]] (personal
-collections of flexiformal repositories).
+[[libraries|libraries]] (usually for community-supported resources; which may maintained
+on MathHub or be imported from an external library for archiving) and
+[[user spaces|user-spaces]] (personal collections of flexiformal repositories).
 
 MathHub content can be authored both in a [[online interface|online-authoring]] or a
 [[offline workflow|offline-authoring]]. The two workflows are coordinated by GIT-based
 distribution facilities.
 
-([[flexiformal|FlexiForms]]) content is uniformly represented
+([[Flexiformal|FlexiForms]]) content is uniformly represented
 in the [[OMDoc/MMT|omdoc-mmt]] format for
 [[interoperability|interoperability]], but can be
 authored/edited in various [[surface formats|surface-formats]]

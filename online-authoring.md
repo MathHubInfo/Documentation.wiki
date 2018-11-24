@@ -1,8 +1,10 @@
-# MathHub Online Authoring
+# MathHub Online Authoring and Editing
 
-The online interface mainly consists of the editing facility built into
-the MathHub system: all archive pages have have an edit tab (if the user
-has sufficient rights).
+The online authoring interface currently consists of the
+[GitLab Web Editor](https://docs.gitlab.com/ee/user/project/repository/web_editor.html)
+for http://gl.mathhub.info: all archive pages have have an edit link that puts the user
+into the web editor, which allows the author to either
+* commit directly to the respective branch of the repository (provided she has the
+rights) or
+* make a pull request that can be merged by a maintainer. 
 
-All [MathHub.info](https://mathhub.info) is versioned via
-[GIT](http://www.git-scm.org) internally.

@@ -17,3 +17,4 @@ Make sure that you have a well-configured MathHub Library, i.e. a group on
 You need a valid math archive with a valid `META-INF/MANIFEST.MF` file which has `title`, `teaser`,
         `description`, and `responsible` fields.
 
+### 3. [posting news](news)

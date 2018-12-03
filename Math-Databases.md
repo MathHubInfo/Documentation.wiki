@@ -44,52 +44,59 @@ http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/F22/
 _Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, Simon Norton, Simon Nickerson, Steve Linton, John Bray, and Rachel Abbott_
 
 
-#### 2. Encyclopedia of Graphs
+#### 2. Database of Permutation Pattern Avoidance
+
+https://math.depaul.edu/bridget/patterns.html
+
+_Bridget Tenner_
+
+
+#### 3. Encyclopedia of Graphs
 
 http://atlas.gregas.eu/
 
 
-#### 3. FindStat (The Combinatorial Statistic Finder)
+#### 4. FindStat (The Combinatorial Statistic Finder)
 
 http://www.findstat.org/
 
 _[Contributors](http://www.findstat.org/Contributors)_
 
 
-#### 4. The House of Graphs
+#### 5. The House of Graphs
 
 https://hog.grinvin.org/
 
 
-#### 5. LMFDB, the database of L-functions, modular forms, and related objects
+#### 6. LMFDB, the database of L-functions, modular forms, and related objects
 
 http://www.lmfdb.org/
 
 _The LMFDB Collaboration_
 
 
-#### 6. The On-Line Encyclopedia of Integer Sequences
+#### 7. The On-Line Encyclopedia of Integer Sequences
 
 https://oeis.org/
 
 Maintained by _The OEIS Foundation_ Inc
 
 
-#### 7. QaoS - Querying Algebraic Objects System
+#### 8. QaoS - Querying Algebraic Objects System
 
 http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
 
 _Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
 
 
-#### 8. Small Graph Database
+#### 9. Small Graph Database
 
 https://jasongrout.org/graph_database
 
 _Jason Grout_
 
 
-#### 9. The SymbolicData Project
+#### 10. The SymbolicData Project
 
 https://symbolicdata.github.io/
 

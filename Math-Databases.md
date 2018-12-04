@@ -1,5 +1,16 @@
 This is a growing catalogue of collections of mathematical objects (possibly in database form) and of lists of such collections.  The section on collections aims to contain the contents of the lists of collections.
 
+### Call to action
+
+If you have a collection or database that is not contained in a catalogue, let me know!
+
+I will also be very grateful for any other comments you might have.
+
+To do so, please open an [issue](https://github.com/MathHubInfo/Documentation/issues) with a label `math db`.
+For other ways of contacting me, see [my FAU page](https://kwarc.info/people/kbercic/)
+
+### Further resources to consider
+
 Possibly more could be found on [EUDAT](https://b2share.eudat.eu/).
 
 There is also a relevant MathOverflow thread on [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)

@@ -16,6 +16,7 @@ Possibly more could be found on [EUDAT](https://b2share.eudat.eu/).
 There is also a relevant MathOverflow thread on [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)
 
 It would make sense to look at MathOverflow posts with keywords such as [database](https://mathoverflow.net/search?q=database).
+* [Database of simplicial polytopes/spheres](https://mathoverflow.net/questions/218316/database-of-simplicial-polytopes-spheres?rq=1)
 
 Unsorted resources:
 * [Manifold atlas](http://www.map.mpim-bonn.mpg.de/Main_Page) (possibly contains a collection of manifolds?)

@@ -221,6 +221,11 @@ _Martin Malandro_
 a book by _Read and Wilson_
 
 
+#### 2. A Census of edge-transitive tetravalent graphs
+http://jan.ucc.nau.edu/~swilson/C4FullSite/index.html
+_Steve Wilson and Primož Potočnik_
+
+
 #### 2. Combinatorial Data: Simple k-Angulations and Planar Hypohamiltonian Graphs
 http://www.jooyandeh.com/Combinatorics/Data/Default.aspx
 _Reza Jooyandeh_

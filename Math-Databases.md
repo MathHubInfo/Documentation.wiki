@@ -226,40 +226,40 @@ http://jan.ucc.nau.edu/~swilson/C4FullSite/index.html
 _Steve Wilson and Primož Potočnik_
 
 
-#### 2. Combinatorial Data: Simple k-Angulations and Planar Hypohamiltonian Graphs
+#### 3. Combinatorial Data: Simple k-Angulations and Planar Hypohamiltonian Graphs
 http://www.jooyandeh.com/Combinatorics/Data/Default.aspx
 _Reza Jooyandeh_
 
 
-#### 3. A Database of Graphs in Combinatorica Format
+#### 4. A Database of Graphs in Combinatorica Format
 
 http://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
 
 _Sriram Pemmaraju and Steven Skiena_
 
 
-#### 4. Parameters of Strongly Regular Graphs
+#### 5. Parameters of Strongly Regular Graphs
 
 https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
 
 _Andries Brouwer_
 
 
-#### 5. Regular Graphs
+#### 6. Regular Graphs
 
 http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
 
 _Markus Meringer_
 
 
-#### 6. Strongly Regular Graphs on at most 64 vertices
+#### 7. Strongly Regular Graphs on at most 64 vertices
 
 http://www.maths.gla.ac.uk/~es/srgraphs.php
 
 _Ted Spence_
 
 
-#### 7. Other graph collections
+#### 8. Other graph collections
 1. [Lists](#Conder) of symmetric graphs and semi-symmetric graphs by Marston Conder
 2. [Lists](#McKay) of graphs by Brendan McKay
 3. [Lists](#Potocnik) of graphs of a prescribed symmetry type and valence by Primož Potočnik

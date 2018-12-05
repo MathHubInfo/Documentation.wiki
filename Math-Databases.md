@@ -21,9 +21,11 @@ It would make sense to look at MathOverflow posts with keywords such as [databas
 Unsorted resources:
 * [Manifold atlas](http://www.map.mpim-bonn.mpg.de/Main_Page) (possibly contains a collection of manifolds?)
 
-## Index
+## <a name="Index">Index</a>
 
-### Catalogue
+### [Database Requirements](#Requirements)
+
+### [Catalogue](#Catalogue)
 
 #### [Databases and related projects](#Databases)
 
@@ -41,13 +43,47 @@ Unsorted resources:
 
 ### [Survey related (other)](#Survey)
 
-# Catalogue
+# <a name="Requirements">Database Requirements</a>
+
+[Go up](#Index) to index.
+
+In alphabetical order.
+
+1. **Citable**  
+The records in the database need to be citable.
+1. **Coverage information**  
+The database interfaces should make explicit the assumptions made by the system and collections as well as providing information on the completeness of the search results. For example for graphs:  _"the search results are complete for your search parameters up to order 511"_.
+1. **Collaborative**  
+The database should be collaborative. It needs to be easy for people to contribute and it must be possible for any data to find out who contributed it and when. In particular,
+    1. adding a new collection should ideally be a declarative task as opposed to a programming one -- it should suffice to describe the structure of the collection,
+    1. changes such as adding new kinds of objects, new collections, new properties, or updates to existing values need to be tracked by the database.
+1. **Decentralised**  
+The database should not rely on the existence of a central authority.  An entry in a local copy of the database should be easily distributable to other copies without any third-party intervention.
+1. **Interoperable**  
+Other systems (like databases and computer algebra systems) should be able to interact with the database. This involves having well defined APIs.
+1. **Non-redundant**  
+The objects should be stored up to isomorphism.
+1. **Provenance**
+1. **Self-explaining**  
+The database interfaces should make accessing definitions of concepts and further information easily available.
+1. **Searchable**  
+The database should have at least a basic search (filter) functionality for objects
+1. **User-friendly**  
+The database should provide suitable interfaces.  This means
+    1. simple, intuitive and easily accessible interfaces for casual users (it should avoid exposing the casual user to low level interfaces, such as Python, SageMath, SQL, \ldots),
+    1. making usage easy or easier for power users.
+
+
+# <a name="Catalogue">Catalogue</a>
+
+[Go up](#Index) to index.
 
 The catalogue is split into three sections: databases, collections and lists of databases/collections.  Both databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, a html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
 
 
 ## <a name="Databases">Databases and related projects</a>
 
+[Go up](#Index) to index.
 
 #### 1. ATLAS of Finite Group Representations (Version 3)
 
@@ -114,6 +150,8 @@ https://symbolicdata.github.io/
 
 
 ## <a name="Collections">Collections</a>
+
+[Go up](#Index) to index.
 
 ### <a name="AbstractPolytopes">Collections of abstract polytopes</a>
 
@@ -314,6 +352,7 @@ _Jukka Kohonen_
 
 ## <a name="Lists">Lists of collections</a>
 
+[Go up](#Index) to index.
 
 #### 1. Crowdsourcing project for the database of numbers of isomorphism types of finite groups
 
@@ -366,6 +405,8 @@ http://www.gap-system.org/Datalib/datalib.html
 
 
 # <a name="Features">Collection features, classification</a>
+
+[Go up](#Index) to index.
 
 Some features to consider for databases:  query API, ...
 

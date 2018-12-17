@@ -159,25 +159,25 @@ https://symbolicdata.github.io/
 ### <a name="AbstractPolytopes">2.1. Collections of abstract polytopes</a>
 
 
-#### 2.1.1. An Atlas of Polytopes for Small Almost Simple Groups
+#### 2.1.1. The Atlas of Abstract Regular Polytopes for Small Almost Simple Groups
 
-https://www.math.auckland.ac.nz/~dleemans/polytopes/
+http://homepages.ulb.ac.be/~dleemans/polytopes/index.html
 
 _Laurence Vauthier and Dimitri Leemans_
 
 
-#### 2.1.2. An Atlas of Small Regular Abstract Polytopes
+#### 2.1.2. An Atlas of Chiral Polytopes for Small Almost Simple Groups
+
+http://homepages.ulb.ac.be/~dleemans/CHIRAL/index.html
+
+_Michael Hartley, Isabel Hubard and Dimitri Leemans_
+
+
+#### 2.1.3. An Atlas of Small Regular Abstract Polytopes
 
 http://www.abstract-polytopes.com/atlas/
 
 _Michael Hartley_
-
-
-#### 2.1.3. An atlas of abstract regular polytopes for small groups
-
-http://www.researchgate.net/publication/226156690_An_atlas_of_abstract_regular_polytopes_for_small_groups
-
-_Dimitri Leemans_
 
 
 #### 2.1.4. Polytopes Derived from Sporadic Simple Groups
@@ -187,10 +187,9 @@ http://www.dr-mikes-maths.com/sporpolys/
 _Michael Hartley_
 
 
-#### 2.1.5. Two atlases of abstract chiral polytopes for small groups
+#### 2.1.5. Atlas of Small Chiral Polytopes
 
 * http://www.abstract-polytopes.com/chiral/
-* https://www.math.auckland.ac.nz/~dleemans/CHIRAL/
 
 _Michael Hartley, Isabel Hubard, and Dimitri Leemans_
 

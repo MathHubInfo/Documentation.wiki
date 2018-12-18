@@ -342,6 +342,13 @@ http://www1.chapman.edu/~jipsen/finitestructures.html
 _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
 
 
+#### 2.4.11. The Knot Atlas
+
+http://katlas.org/wiki/Main_Page
+
+_wiki_
+
+
 ### <a name="EUDAT">2.5. EUDAT</a>
 
 

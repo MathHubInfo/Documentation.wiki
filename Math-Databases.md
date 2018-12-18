@@ -81,6 +81,8 @@ The database should provide suitable interfaces.  This means
 
 The catalogue is split into three sections: databases, collections and lists of databases/collections.  Both databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, a html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
 
+An overview table (also work in progress) is available at [mathdb.mathhub.info](https://mathdb.mathhub.info/).
+
 
 ## <a name="Databases">1. Databases and related projects</a>
 

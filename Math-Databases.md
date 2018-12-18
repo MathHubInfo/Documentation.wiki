@@ -289,7 +289,7 @@ _Izumi Miyamoto and Akihide Hanaki_
 
 #### 2.4.3. Encyclopedia of Quadri-Figures
 
-https://vim-adventures.com/
+https://chrisvantienhoven.nl/mathematics/encyclopedia
 
 _Chris van Tienhoven_
 

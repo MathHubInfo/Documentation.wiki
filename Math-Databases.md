@@ -27,15 +27,7 @@ Unsorted resources:
 
 ### [Catalogue](#Catalogue)
 
-#### [Databases and related projects](#Databases)
-
-#### [Collections](#Collections)
-
-* [Collections of abstract polytopes](#AbstractPolytopes)
-* [Collections of lattices](#Lattices)
-* [Collections of graphs](#Graphs)
-* [Other collections](#Other)
-* [EUDAT](#EUDAT)
+#### [Collections and Databases](#CollectionsDatabases)
 
 #### [Lists](Lists)
 
@@ -79,282 +71,65 @@ The database should provide suitable interfaces.  This means
 
 [Go up](#Index) to index.
 
-The catalogue is split into three sections: databases, collections and lists of databases/collections.  Both databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, a html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
-
-An overview table (also work in progress) is available at [mathdb.mathhub.info](https://mathdb.mathhub.info/).
+Databases and collections represent mathematical resources which contain structured information about a large (for some value of large) number of mathematical objects.  Resources which appear to have some sort of a software infrastructure (beyond, say, an html table) are collected in the databases section.  Simpler resources are collected in the collections section.  This categorisation is for now performed at a glance and it is possible that some resources will get recategorised.
 
 
-## <a name="Databases">1. Databases and related projects</a>
+## <a name="CollectionsDatabases">2. Collections and databases</a>
 
 [Go up](#Index) to index.
 
-### 1.1. List of databases
+This is a list of collections that are not yet included in the overview table (also work in progress), available at [mathdb.mathhub.info](https://mathdb.mathhub.info/).
 
-#### 1.1.1 ATLAS of Finite Group Representations (Version 3)
-
-http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/F22/
-
-_Robert Wilson, Peter Walsh, Jonathan Tripp, Ibrahim Suleiman, Richard Parker, Simon Norton, Simon Nickerson, Steve Linton, John Bray, and Rachel Abbott_
-
-
-#### 1.1.2. Database of Permutation Pattern Avoidance
-
-https://math.depaul.edu/bridget/patterns.html
-
-_Bridget Tenner_
-
-
-#### 1.1.3. Encyclopedia of Graphs
-
-http://atlas.gregas.eu/
-
-
-#### 1.1.4. FindStat (The Combinatorial Statistic Finder)
-
-http://www.findstat.org/
-
-_[Contributors](http://www.findstat.org/Contributors)_
-
-
-#### 1.1.5. The House of Graphs
-
-https://hog.grinvin.org/
-
-
-#### 1.1.6. LMFDB, the database of L-functions, modular forms, and related objects
-
-http://www.lmfdb.org/
-
-_The LMFDB Collaboration_
-
-
-#### 1.1.7. The On-Line Encyclopedia of Integer Sequences
-
-https://oeis.org/
-
-Maintained by _The OEIS Foundation_ Inc
-
-
-#### 1.1.8. QaoS - Querying Algebraic Objects System
-
-http://qaos.math.tu-berlin.de/cgi-bin/qaos/query.scm
-
-_Sebastian Freundt, Sebastian Pauli, and Robert Fraatz_
-
-
-#### 1.1.9. Small Graph Database
-
-https://jasongrout.org/graph_database
-
-_Jason Grout_
-
-
-#### 1.1.10. The SymbolicData Project
-
-https://symbolicdata.github.io/
-
-
-## <a name="Collections">2. Collections</a>
-
-[Go up](#Index) to index.
-
-### <a name="AbstractPolytopes">2.1. Collections of abstract polytopes</a>
-
-
-#### 2.1.1. The Atlas of Abstract Regular Polytopes for Small Almost Simple Groups
-
-http://homepages.ulb.ac.be/~dleemans/polytopes/index.html
-
-_Laurence Vauthier and Dimitri Leemans_
-
-
-#### 2.1.2. An Atlas of Chiral Polytopes for Small Almost Simple Groups
-
-http://homepages.ulb.ac.be/~dleemans/CHIRAL/index.html
-
-_Michael Hartley, Isabel Hubard and Dimitri Leemans_
-
-
-#### 2.1.3. An Atlas of Small Regular Abstract Polytopes
-
-http://www.abstract-polytopes.com/atlas/
-
-_Michael Hartley_
-
-
-#### 2.1.4. Polytopes Derived from Sporadic Simple Groups
-
-http://www.dr-mikes-maths.com/sporpolys/
-
-_Michael Hartley_
-
-
-#### 2.1.5. Atlas of Small Chiral Polytopes
-
-* http://www.abstract-polytopes.com/chiral/
-
-_Michael Hartley, Isabel Hubard, and Dimitri Leemans_
-
-
-### <a name="Lattices">2.2. Collections of lattices</a>
-
-
-#### 2.2.1. An atlas of subgroup lattices of finite almost simple groups
-
-http://homepages.ulb.ac.be/~dleemans/atlaslat/
-
-_Thomas Connor and Dimitri Leemans_
-
-
-#### 2.2.2. The unlabeled lattices on <=15 nodes
-
-http://www.shsu.edu/mem037/Lattices.html
-
-_Martin Malandro_
-
-
-#### 2.2.3. Other lattice collections
-1. Some [lists](#Jipsen) by Peter Jipsen
-
-
-### <a name="Graphs">2.3. Collections of graphs</a>
-
-
-#### 2.3.1. An Atlas of Graphs
-
-a book by _Read and Wilson_
-
-
-#### 2.3.2. A Census of edge-transitive tetravalent graphs
-http://jan.ucc.nau.edu/~swilson/C4FullSite/index.html
-_Steve Wilson and Primož Potočnik_
-
-
-#### 2.3.3. Combinatorial Data: Simple k-Angulations and Planar Hypohamiltonian Graphs
-http://www.jooyandeh.com/Combinatorics/Data/Default.aspx
-_Reza Jooyandeh_
-
-
-#### 2.3.4. A Database of Graphs in Combinatorica Format
-
-http://www3.cs.stonybrook.edu/~skiena/combinatorica/graphs/
-
-_Sriram Pemmaraju and Steven Skiena_
-
-
-#### 2.3.5. Parameters of Strongly Regular Graphs
+#### 1. Parameters of Strongly Regular Graphs
 
 https://www.win.tue.nl/~aeb/graphs/srg/srgtab.html
 
 _Andries Brouwer_
 
 
-#### 2.3.6. Regular Graphs
-
-http://www.mathe2.uni-bayreuth.de/markus/reggraphs.html
-
-_Markus Meringer_
-
-
-#### 2.3.7. Strongly Regular Graphs on at most 64 vertices
-
-http://www.maths.gla.ac.uk/~es/srgraphs.php
-
-_Ted Spence_
-
-
-#### 2.3.8. Other graph collections
-1. [Lists](#Conder) of symmetric graphs and semi-symmetric graphs by Marston Conder
-2. [Lists](#McKay) of graphs by Brendan McKay
-3. [Lists](#Potocnik) of graphs of a prescribed symmetry type and valence by Primož Potočnik
-4. [Lists](#Royle) of graphs by Gordon Royle
-
-
-### <a name="Other">2.4. Other collections</a>
-
-
-#### 2.4.1. Atlas of primitive geometries of rank 2 for sporadic groups
-
-https://data.adam-journal.eu/apg/
-
-_Dimitri Leemans and Bernardo Rodrigues_
-
-
-#### 2.4.2. Classification of association schemes with small vertices
-
-http://math.shinshu-u.ac.jp/~hanaki/as/
-
-_Izumi Miyamoto and Akihide Hanaki_
-
-
-#### 2.4.3. Encyclopedia of Quadri-Figures
-
-https://chrisvantienhoven.nl/mathematics/encyclopedia
-
-_Chris van Tienhoven_
-
-
-#### 2.4.4. <a name="Conder">Lists</a> of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
+#### 2. <a name="Conder">Lists</a> of regular maps, hypermaps and polytopes, trivalent symmetric graphs, and surface actions
 
 https://www.math.auckland.ac.nz/~conder/
 
 _Marston Conder_
 
 
-#### 2.4.5. Several <a name="Potocnik">lists</a> of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
+#### 3. Several <a name="Potocnik">lists</a> of graphs of a prescribed symmetry type and valence, and some other combinatorial and algebraic structures
 
 https://www.fmf.uni-lj.si/~potocnik/work.htm
 
 _Primož Potočnik_
 
 
-#### 2.4.6. Combinatorial <a name="Royle">Catalogues</a>
+#### 4. Combinatorial <a name="Royle">Catalogues</a>
 
 http://staffhome.ecm.uwa.edu.au/~00013890/data.html
 
 _Gordon Royle_
 
 
-#### 2.4.7. Combinatorial <a name="McKay">Data</a>
+#### 5. Combinatorial <a name="McKay">Data</a>
 
 http://users.cecs.anu.edu.au/~bdm/data/
 
 _Brendan McKay_
 
 
-#### 2.4.8. Combinatorial Data
+#### 6. Combinatorial Data
 
 http://users.monash.edu.au/~iwanless/data/
 
 _Ian Wanless_
 
 
-#### 2.4.9. A database of Galois polynomials
-
-http://pari.math.u-bordeaux.fr/galpol/
-
-_Bill Allombert and Igor Schein_. Group data taken from GAP and the SMALL GROUPS LIBRARY by _Hans Ulrich Besche, 
-Bettina Eick, and Eamonn O'Brien_. 
-
-
-#### 2.4.10. Some <a name="Jipsen">Lists</a> of finite Structures
+#### 7. Some <a name="Jipsen">Lists</a> of finite Structures
 
 http://www1.chapman.edu/~jipsen/finitestructures.html
 
 _[Peter Jipsen](http://www1.chapman.edu/~jipsen)_
 
 
-#### 2.4.11. The Knot Atlas
-
-http://katlas.org/wiki/Main_Page
-
-_wiki_
-
-
-### <a name="EUDAT">2.5. EUDAT</a>
-
-
-#### 2.5.1. Lists of finite lattices in four families stored in xz-compressed digraph6 format
+#### 8. Lists of finite lattices in four families stored in xz-compressed digraph6 format
 
 1. Modular vertically indecomposable lattices up to 30 elements
 2. Duals of semimodular vertically indecomposable lattices up to 25 elements

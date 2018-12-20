@@ -201,7 +201,9 @@ http://www.gap-system.org/Datalib/datalib.html
 
 [Go up](#Index) to index.
 
-Some features to consider for databases:  query API, ...
+Some additional features to consider for databases:  query API, license, ...
+
+Sometimes it makes more sense to just generate objects on the fly.  Are there systems that partly store, partly generate on the fly? (Small Groups in GAP?)
 
 ## Fingerprints and related
 
@@ -212,10 +214,3 @@ For fingerprinting resources, see the [papers](#Papers).
 ## Querying
 
 What kind of querying does the collection support?  Do the queries only use the object data or do they look at the structure of encoded objects directly in some way?
-
-
-# <a name="Survey">Survey related (other)</a>
-
-## Interview questions
-
-* Why do mathematicians construct of lists, catalogues, etc of mathematical objects?

@@ -1,5 +1,7 @@
 This is a growing catalogue of collections of mathematical objects (possibly in database form) and of lists of such collections.  The section on collections aims to contain the contents of the lists of collections.
 
+The main contents of the catalogue are available as an overview table at [mathdb.mathhub.info](https://mathdb.mathhub.info/).  Collections and databases that are not yet entered in the overview table are listed in the section [Collections and Databases](CollectionsDatabases).
+
 ### Call to action
 
 If you have a collection or database that is not contained in a catalogue, let me know!

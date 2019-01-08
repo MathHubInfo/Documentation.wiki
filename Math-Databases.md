@@ -22,6 +22,8 @@ It would make sense to look at MathOverflow posts with keywords such as [databas
 
 Unsorted resources:
 * [Manifold atlas](http://www.map.mpim-bonn.mpg.de/Main_Page) (possibly contains a collection of manifolds?)
+* [Number theory calculator sites/tables](http://www.numbertheory.org/ntw/N1.html)
+* [Kluners-Malle number field database](http://galoisdb.math.upb.de/) (broken link?)
 
 ## <a name="Index">Index</a>
 

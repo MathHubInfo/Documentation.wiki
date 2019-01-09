@@ -70,6 +70,7 @@ The database should provide suitable interfaces.  This means
     1. simple, intuitive and easily accessible interfaces for casual users (it should avoid exposing the casual user to low level interfaces, such as Python, SageMath, SQL, \ldots),
     1. making usage easy or easier for power users.
 
+*TODO*: findable, accessible, interoperable and reusable (FAIR)
 
 # <a name="Catalogue">Catalogue</a>
 

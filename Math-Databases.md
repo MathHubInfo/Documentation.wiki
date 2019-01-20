@@ -219,3 +219,48 @@ For fingerprinting resources, see the [papers](#Papers).
 ## Querying
 
 What kind of querying does the collection support?  Do the queries only use the object data or do they look at the structure of encoded objects directly in some way?
+
+
+# <a name="Notes">Notes</a>
+
+## FAIR principles
+
+See _Turning FAIR into reality_, chapters 1.7, 8.
+
+### Findable 
+
+* F1. (meta)data are assigned a globally unique and persistent identifier 
+* F2. data are described with rich metadata (defined by R1 below)
+* F3. metadata clearly and explicitly include the identifier of the data it describes
+* F4. (meta)data are registered or indexed in a searchable resource
+
+Data are Findable when they are described by sufficiently rich metadata and registered or indexed in a searchable resource that is known and accessible to potential users. Additionally, a unique and persistent identifier should be assigned such that the data can be unequivocally referenced and cited in research communications. The identifier enables persistent linkages to be established between the data, metadata and other related materials in order to assist data discovery and reuse. Related materials may include the code or models necessary to use the data, research literature that provides further insights into the creation and interpretation of the data and other related information.
+
+### Accessible
+
+* A1. (meta)data are retrievable by their identifier using a standardized communications protocol
+    1. the protocol is free, open and universally implementable
+    1. the protocol allows for an authentication and authorization procedure, where necessary
+* A2. metadata are accessible, even when the data are no longer available
+
+Accessible data objects can be obtained by humans and machines upon appropriate authorisation and through a well-defined and universally implementable protocol. In other words, anyone with a computer and an Internet connection should be able to access at least the metadata. It is important to emphasise that Accessible in FAIR does not mean Open without constraint. Accessibility means that the human or machine is provided - through metadata - with the precise conditions by which the data are accessible13 and that the mechanisms and technical protocols for data access are implemented such that the data and/or metadata can be accessed and used at scale, by machines, across the web.
+
+### Interoperable
+
+* I1. (meta)data use a formal, accessible, shared, and broadly applicable language for knowledge representation
+* I2. (meta)data uses vocabularies that follow FAIR principles
+* I3. (meta)data include qualified references to other (meta)data
+
+Interoperable data and metadata are described in the FAIR principles as those that use a formal, accessible, shared, and broadly applicable language for knowledge representation. They use vocabularies which themselves follow the FAIR principles, and they include qualified references to other data or metadata. What this describes is semantic interoperability. In other words, the data are described using normative and community recognised specifications, vocabularies and standards that determine the precise meaning of concepts and qualities that the data represent. It is this that allows the data to be ‘machine-actionable’ so that the values for a set of attributes can be scrutinised across a vast array of data sets in the sound knowledge that the attributes being measured or represented are indeed the same. Interoperability is an essential feature in the value and usability of data. It is not only semantics but also technical and legal interoperability. Technical interoperability means that the data and related information is encoded using a standard that can be read on all applicable systems. In FAIR, legal interoperability falls under the principle that data should be ‘Reusable’.
+
+### Reusable
+
+\item R1. (meta)data are richly described with a plurality of accurate and relevant attributes
+    1. (meta)data are released with a clear and accessible data usage license
+    2. (meta)data are associated with data provenance
+    3. (meta)data meet domain relevant community standards
+
+For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.R1. (meta)data are richly described with a plurality of accurate and relevant attributes R1.1. (meta)data are released with a clear and accessible data usage license
+\item R1.2. (meta)data are associated with data provenance
+\item R1.3. (meta)data meet domain relevant community standards
+\item For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.

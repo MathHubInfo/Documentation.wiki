@@ -39,6 +39,8 @@ Unsorted resources:
 
 ### [Survey related (other)](#Survey)
 
+### [Notes](#Notes)
+
 # <a name="Requirements">Database Requirements</a>
 
 [Go up](#Index) to index.
@@ -255,12 +257,9 @@ Interoperable data and metadata are described in the FAIR principles as those th
 
 ### Reusable
 
-\item R1. (meta)data are richly described with a plurality of accurate and relevant attributes
+* R1. (meta)data are richly described with a plurality of accurate and relevant attributes
     1. (meta)data are released with a clear and accessible data usage license
     2. (meta)data are associated with data provenance
     3. (meta)data meet domain relevant community standards
 
-For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.R1. (meta)data are richly described with a plurality of accurate and relevant attributes R1.1. (meta)data are released with a clear and accessible data usage license
-\item R1.2. (meta)data are associated with data provenance
-\item R1.3. (meta)data meet domain relevant community standards
-\item For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.
+For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.

@@ -31,6 +31,8 @@ Unsorted resources:
 
 ### [Database Requirements](#Requirements)
 
+### [Updated Requirements](#Requirements2)
+
 ### [Contents](#SurveyContents)
 
 ### [Collection features, classification](#Features)
@@ -68,7 +70,58 @@ The database should provide suitable interfaces.  This means
     1. simple, intuitive and easily accessible interfaces for casual users (it should avoid exposing the casual user to low level interfaces, such as Python, SageMath, SQL, \ldots),
     1. making usage easy or easier for power users.
 
-*TODO*: findable, accessible, interoperable and reusable (FAIR)
+# <a name="Requirements2">Updated Requirements</a>
+
+[Go up](#Index) to index.
+
+This is a draft.
+
+#### Findable
+
+*Shallow:*
+- The dataset is assigned a globally unique and persistent identifier.
+- The dataset has rich metadata.
+- The metadata are registered or indexed in a searchable resource
+
+*Deep:*
+- Each object is assigned a globally unique and persistent identifier (within the dataset, globally?)
+
+#### Accessible
+
+*Shallow:*
+
+- The metadata are retrievable by their identifier using a standardized communications protocol
+
+*Deep:*
+
+- The data are retrievable by their identifier using a standardized communications protocol (url)
+
+#### Interoperable
+
+*Shallow:*
+
+- Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation
+- Metadata use vocabularies that follow FAIR principles
+- Metadata include qualified references to other (meta)data
+
+*Deep:*
+
+- Data use a formal, accessible, shared, and broadly applicable language for knowledge representation
+- Data use vocabularies that follow FAIR principles
+- Data include qualified references to other (meta)data
+
+#### Reusable
+
+*Shallow:*
+
+- Metadata are richly described with a plurality of accurate and relevant attributes
+- Data are released with a clear and accessible data usage license
+- Metadata are associated with data provenance
+- Metadata meet domain relevant community standards
+
+*Deep:*
+
+-
 
 # <a name="SurveyContents">Contents</a>
 

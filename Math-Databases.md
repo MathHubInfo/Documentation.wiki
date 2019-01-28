@@ -2,7 +2,7 @@
 
 The main contents of the catalogue are available as an overview table at [mathdb.mathhub.info](https://mathdb.mathhub.info/).
 
-Collections and databases that are not yet entered in the overview table are listed in the section [TODO](TODO).
+Collections and databases that are not yet entered in the overview table are listed in the section [TODO](#TODO).
 
 ### Call to action
 

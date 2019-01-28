@@ -134,6 +134,9 @@ http://magma.maths.usyd.edu.au/magma/download/db/
 #### 2. Overview of data libraries in GAP
 http://www.gap-system.org/Datalib/datalib.html
 
+#### 3. SageMath databases
+http://doc.sagemath.org/html/en/reference/databases/index.html
+
 
 
 # <a name="Features">Collection features, classification</a>

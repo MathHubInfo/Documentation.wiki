@@ -31,7 +31,7 @@ Unsorted resources:
 
 ### [Database Requirements](#Requirements)
 
-### [Contents](#Contents)
+### [Contents](#SurveyContents)
 
 ### [Collection features, classification](#Features)
 
@@ -70,7 +70,7 @@ The database should provide suitable interfaces.  This means
 
 *TODO*: findable, accessible, interoperable and reusable (FAIR)
 
-# <a name="Contents">Contents</a>
+# <a name="SurveyContents">Contents</a>
 
 [Go up](#Index) to index.
 

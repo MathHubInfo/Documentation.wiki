@@ -78,11 +78,11 @@ This is a draft.
 ## FAIR
 
 FAIR Requirement short-hand:
-- *D*: deep,
-- *F*, *A*, *I*, *R*: findable, accessible, interoperable, or reusable, 
-- *n*: number of requirement within one of the FAIR categories,
-- *M*, *D*: meta or dataset requirement,
-- *n*: number of requirement within the current requirement.
+- **D**: deep,
+- **F**, **A**, **I**, **R**: findable, accessible, interoperable, or reusable, 
+- **n**: number of requirement within one of the FAIR categories,
+- **M**, **D**: meta or dataset requirement,
+- **n**: number of requirement within the current requirement.
 These properties are adapted from [FAIR Principles](https://doi.org/10.1038/sdata.2016.18) and extended by corresponding deep (entry level) requirements.
 
 ### Findable

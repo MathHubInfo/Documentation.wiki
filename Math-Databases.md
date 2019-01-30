@@ -75,17 +75,33 @@ The database should provide suitable interfaces.  This means
 
 This is a draft.
 
-#### Findable
+FAIR Requirement short-hand:
+- *D*: deep,
+- *F*, *A*, *I*, *R*: findable, accessible, interoperable, or reusable, 
+- *n*: number of requirement within one of the FAIR categories,
+- *M*, *D*: meta or dataset requirement,
+- *n*: number of requirement within the current requirement.
+These properties are adapted from [FAIR Principles](https://doi.org/10.1038/sdata.2016.18) and extended by corresponding deep (entry level) requirements.
 
-*Shallow:*
-- The dataset is assigned a globally unique and persistent identifier.
-- The dataset has rich metadata.
-- The metadata are registered or indexed in a searchable resource
+### Findable
 
-*Deep:*
-- Each object is assigned a globally unique and persistent identifier (within the dataset, globally?)
+*F1M* The metadata have a globally unique and persistent identifier.
 
-#### Accessible
+*F1D* The data have a globally unique and persistent identifier.
+
+*F2* The dataset has rich metadata (as defined by *R*).
+
+*F3* The metadata clearly and explicitly include the identifier of the data it describes.
+
+*F4M* The metadata are registered or indexed in a searchable resource.
+
+*F4D* The data are registered or indexed in a searchable resource.
+
+*DF* Each object is assigned a unique and persistent identifier (within the dataset).
+
+Note that *F1* and *F4* could be different for the metadata and the data.  A typical example would be where the metadata are in a paper format (indexed, searchable in one of the standard systems) and the dataset is hosted on a researcher's website (the website url is not considered to be persistent identifier, usually only indexed by a search engine).
+
+### Accessible
 
 *Shallow:*
 

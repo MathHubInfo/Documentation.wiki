@@ -87,70 +87,77 @@ These properties are adapted from [FAIR Principles](https://doi.org/10.1038/sdat
 
 ### Findable
 
-*F1M* The metadata have a globally unique and persistent identifier.
+**F1M** The metadata have a globally unique and persistent identifier.
 
-*F1D* The data have a globally unique and persistent identifier.
+**F1D** The data have a globally unique and persistent identifier.
 
-*F2* The dataset has rich metadata (as defined by *R*).
+**F2** The dataset has rich metadata (as defined by *R*).
 
-*F3* The metadata clearly and explicitly include the identifier of the data it describes.
+**F3** The metadata clearly and explicitly include the identifier of the data it describes.
 
-*F4M* The metadata are registered or indexed in a searchable resource.
+**F4M** The metadata are registered or indexed in a searchable resource.
 
-*F4D* The data are registered or indexed in a searchable resource.
+**F4D** The data are registered or indexed in a searchable resource.
 
-*DF* Each object is assigned a unique and persistent identifier (within the dataset).
+**DF** Each object is assigned a unique and persistent identifier (within the dataset).
 
-Note that *F1* and *F4* could be different for the metadata and the data.  A typical example would be where the metadata are in a paper format (indexed, searchable in one of the standard systems) and the dataset is hosted on a researcher's website (the website url is not considered to be persistent identifier, usually only indexed by a search engine).
+Note that **F1** and **F4** could be different for the metadata and the data.  A typical example would be where the metadata are in a paper format (indexed, searchable in one of the standard systems) and the dataset is hosted on a researcher's website (the website url is not considered to be persistent identifier, usually only indexed by a search engine).
 
 ### Accessible
 
-*A1M* The metadata are retrievable by their identifier using a standardized communications protocol.
+**A1M** The metadata are retrievable by their identifier using a standardized communications protocol.
 
-*A1M1* The protocol is free, open and universally implementable.
+**A1M1** The protocol is free, open and universally implementable.
 
-*A1M2* The protocol allows for an authentication and authorization procedure, where necessary.
+**A1M2** The protocol allows for an authentication and authorization procedure, where necessary.
 
-*A1D* The data are retrievable by its identifier using a standardized communications protocol.
+**A1D** The data are retrievable by its identifier using a standardized communications protocol.
 
-*A1D1* The protocol is free, open and universally implementable.
+**A1D1** The protocol is free, open and universally implementable.
 
-*A1D2* The protocol allows for an authentication and authorization procedure, where necessary.
+**A1D2** The protocol allows for an authentication and authorization procedure, where necessary.
 
-*A2* Metadata are accessible, even when the data are no longer available.
+**A2** Metadata are accessible, even when the data are no longer available.
 
-*DA* Each datum is retrievable by its identifier using a standardized communications protocol.
+**DA** Each datum is retrievable by its identifier using a standardized communications protocol.
 
-*DA1* The protocol is free, open and universally implementable.
+**DA1** The protocol is free, open and universally implementable.
 
-*DA2* The protocol allows for an authentication and authorization procedure, where necessary.
+**DA2** The protocol allows for an authentication and authorization procedure, where necessary.
 
 ### Interoperable
 
-*I1M* Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation.
+**I1M** Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation.
 
-*I1D* The data use a formal, accessible, shared, and broadly applicable language for knowledge representation.
+**I1D** The data use a formal, accessible, shared, and broadly applicable language for knowledge representation.
 
-*I2M* Metadata use vocabularies that follow FAIR principles.
+**I2M** Metadata use vocabularies that follow FAIR principles.
 
-*I2D* Data use vocabularies that follow FAIR principles.
+**I2D** Data use vocabularies that follow FAIR principles.
 
-*I3M* Metadata include qualified references to other metadata.
+**I3M** Metadata include qualified references to other metadata.
 
-*I3D* Data include qualified references to other data.
+**I3D** Data include qualified references to other data.
 
-*DI* The encodings are well documented.
+**DI** The encodings are well documented.
 
 ### Reusable
 
-*RM* Metadata are richly described with a plurality of accurate and relevant attributes.
-*RM1* Metadata are released with a clear and accessible data usage license.
-*RM2* Metadata are associated with data provenance.
-*RM3* Metadata meet domain relevant community standards.
-*RD* Data are richly described with a plurality of accurate and relevant attributes.
-*RD1* Data are released with a clear and accessible data usage license.
-*RD2* Data are associated with data provenance.
-*RD3* Data meet domain relevant community standards.
+**RM** Metadata are richly described with a plurality of accurate and relevant attributes.
+
+**RM1** Metadata are released with a clear and accessible data usage license.
+
+**RM2** Metadata are associated with data provenance.
+
+**RM3** Metadata meet domain relevant community standards.
+
+**RD** Data are richly described with a plurality of accurate and relevant attributes.
+
+**RD1** Data are released with a clear and accessible data usage license.
+
+**RD2** Data are associated with data provenance.
+
+**RD3** Data meet domain relevant community standards.
 
 ## Other Requirements
 

@@ -75,6 +75,8 @@ The database should provide suitable interfaces.  This means
 
 This is a draft.
 
+## FAIR
+
 FAIR Requirement short-hand:
 - *D*: deep,
 - *F*, *A*, *I*, *R*: findable, accessible, interoperable, or reusable, 
@@ -103,40 +105,56 @@ Note that *F1* and *F4* could be different for the metadata and the data.  A typ
 
 ### Accessible
 
-*Shallow:*
+*A1M* The metadata are retrievable by their identifier using a standardized communications protocol.
 
-- The metadata are retrievable by their identifier using a standardized communications protocol
+*A1M1* The protocol is free, open and universally implementable.
 
-*Deep:*
+*A1M2* The protocol allows for an authentication and authorization procedure, where necessary.
 
-- The data are retrievable by their identifier using a standardized communications protocol (url)
+*A1D* The data are retrievable by its identifier using a standardized communications protocol.
 
-#### Interoperable
+*A1D1* The protocol is free, open and universally implementable.
 
-*Shallow:*
+*A1D2* The protocol allows for an authentication and authorization procedure, where necessary.
 
-- Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation
-- Metadata use vocabularies that follow FAIR principles
-- Metadata include qualified references to other (meta)data
+*A2* Metadata are accessible, even when the data are no longer available.
 
-*Deep:*
+*DA* Each datum is retrievable by its identifier using a standardized communications protocol.
 
-- Data use a formal, accessible, shared, and broadly applicable language for knowledge representation
-- Data use vocabularies that follow FAIR principles
-- Data include qualified references to other (meta)data
+*DA1* The protocol is free, open and universally implementable.
 
-#### Reusable
+*DA2* The protocol allows for an authentication and authorization procedure, where necessary.
 
-*Shallow:*
+### Interoperable
 
-- Metadata are richly described with a plurality of accurate and relevant attributes
-- Data are released with a clear and accessible data usage license
-- Metadata are associated with data provenance
-- Metadata meet domain relevant community standards
+*I1M* Metadata use a formal, accessible, shared, and broadly applicable language for knowledge representation.
 
-*Deep:*
+*I1D* The data use a formal, accessible, shared, and broadly applicable language for knowledge representation.
 
--
+*I2M* Metadata use vocabularies that follow FAIR principles.
+
+*I2D* Data use vocabularies that follow FAIR principles.
+
+*I3M* Metadata include qualified references to other metadata.
+
+*I3D* Data include qualified references to other data.
+
+*DI* The encodings are well documented.
+
+### Reusable
+
+*RM* Metadata are richly described with a plurality of accurate and relevant attributes.
+*RM1* Metadata are released with a clear and accessible data usage license.
+*RM2* Metadata are associated with data provenance.
+*RM3* Metadata meet domain relevant community standards.
+*RD* Data are richly described with a plurality of accurate and relevant attributes.
+*RD1* Data are released with a clear and accessible data usage license.
+*RD2* Data are associated with data provenance.
+*RD3* Data meet domain relevant community standards.
+
+## Other Requirements
+
+1. 
 
 # <a name="SurveyContents">Contents</a>
 

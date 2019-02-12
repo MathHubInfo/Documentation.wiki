@@ -89,19 +89,19 @@ Globally unique and persistent identifiers remove ambiguity in the meaning of yo
 
 #### <a name="F2">F2</a>: Data are described with rich metadata
 
-**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/)
+**Levels:** metadata; [F2 at GO FAIR](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/)
 
 Rich metadata allow a computer to automatically accomplish routine and tedious sorting and prioritising tasks that currently demand a lot of attention from researchers.  Rich metadata implies that you should not presume that you know who will want to use your data, or for what purpose.
 
 #### <a name="F3">F3</a>: Metadata clearly and explicitly include the identifier of the data they describe
 
-**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/)
+**Levels:** metadata; [F3 at GO FAIR](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/)
 
 The metadata and the dataset they describe are usually separate files. The association between a metadata file and the dataset should be made explicit by mentioning a dataset’s globally unique and persistent identifier in the metadata.
 
 #### <a name="F4">F4</a>: (Meta)data are registered or indexed in a searchable resource
 
-**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/)
+**Levels:** dataset, datum, metadata; [F4 at GO FAIR](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/)
 
 The metadata and the dataset they describe are usually separate files. The association between a metadata file and the dataset should be made explicit by mentioning a dataset’s globally unique and persistent identifier in the metadata.
 
@@ -109,25 +109,25 @@ The metadata and the dataset they describe are usually separate files. The assoc
 
 #### <a name="A1">A1</a>: (Meta)data are retrievable by their identifier using a standardised communication protocol
 
-**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/)
+**Levels:** dataset, datum, metadata; [A1 at GO FAIR](https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/)
 
 FAIR data retrieval should be mediated without specialised tools or communication methods. So, clearly define who can access the actual data, and specify how.  Most users of the internet retrieve data by ‘clicking on a link’. This is a high-level interface to a low-level protocol called tcp, that the computer executes to load data in the user’s web browser.
 
 #### <a name="A11">A1.1</a>: The protocol is open, free and universally implementable
 
-**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/)
+**Levels:** dataset, datum, metadata; [A1.1 at GO FAIR](https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/)
 
 To maximise data reuse, the protocol should be free (no-cost) and open (-sourced) and thus globally implementable to facilitate data retrieval. Anyone with a computer and an internet connection can access at least the metadata.
 
 #### <a name="A12">A1.2</a>: The protocol allows for an authentication and authorisation where necessary
 
-**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/)
+**Levels:** dataset, datum, metadata; [A1.2 at GO FAIR](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/)
 
 This is a key, but often misunderstood, element of FAIR. The ‘A’ in FAIR does not necessarily mean ‘open’ or ‘free’. Rather, it implies that one should provide the exact conditions under which the data are accessible. Hence, even heavily protected and private data can be FAIR. Ideally, accessibility is specified in such a way that a machine can automatically understand the requirements, and then either automatically execute the requirements or alert the user to the requirements.
 
 #### <a name="A2">A2</a>: Metadata should be accessible even when the data is no longer available
 
-**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/)
+**Levels:** metadata; [A2 at GO FAIR](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/)
 
 Metadata are valuable in and of themselves, when planning research, especially replication studies. Even if the original data are missing, tracking down people, institutions or publications associated with the original research can be extremely useful.
 

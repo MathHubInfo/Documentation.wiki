@@ -32,7 +32,7 @@ Unsorted resources:
 
 ### [Updated Requirements](#Requirements2)
 
-#### [FAIR](#FAIR)
+#### [FAIR Principles](#FAIR)
 
 ### [Contents](#SurveyContents)
 

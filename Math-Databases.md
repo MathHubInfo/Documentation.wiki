@@ -36,8 +36,6 @@ Unsorted resources:
 
 ### [Collection features, classification](#Features)
 
-### [FAIR Principles](#FAIR)
-
 # <a name="Requirements">Database Requirements</a>
 
 [Go up](#Index) to index.
@@ -75,7 +73,64 @@ The database should provide suitable interfaces.  This means
 
 This is a draft.
 
-## FAIR
+## <a name="FAIR">FAIR</a>
+
+The descriptions of the principles are short excerpts from [GO FAIR](https://www.go-fair.org/fair-principles/).
+
+### <a name="F">Findable</a>
+
+#### <a name="F1">F1</a>: (Meta)data are assigned globally unique and persistent identifiers
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/)
+
+Globally unique and persistent identifiers remove ambiguity in the meaning of your published data by assigning a unique identifier to every element of metadata and every concept/measurement in your dataset.
+
+#### <a name="F2">F2</a>: Data are described with rich metadata
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/)
+
+Rich metadata allow a computer to automatically accomplish routine and tedious sorting and prioritising tasks that currently demand a lot of attention from researchers.  Rich metadata implies that you should not presume that you know who will want to use your data, or for what purpose.
+
+#### <a name="F3">F3</a>: Metadata clearly and explicitly include the identifier of the data they describe
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f3-metadata-clearly-explicitly-include-identifier-data-describe/)
+
+The metadata and the dataset they describe are usually separate files. The association between a metadata file and the dataset should be made explicit by mentioning a dataset’s globally unique and persistent identifier in the metadata.
+
+#### <a name="F4">F4</a>: (Meta)data are registered or indexed in a searchable resource
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/)
+
+The metadata and the dataset they describe are usually separate files. The association between a metadata file and the dataset should be made explicit by mentioning a dataset’s globally unique and persistent identifier in the metadata.
+
+### <a name="A">Accessible</a>
+
+#### <a name="A1">A1</a>: (Meta)data are retrievable by their identifier using a standardised communication protocol
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/metadata-retrievable-identifier-standardised-communication-protocol/)
+
+FAIR data retrieval should be mediated without specialised tools or communication methods. So, clearly define who can access the actual data, and specify how.  Most users of the internet retrieve data by ‘clicking on a link’. This is a high-level interface to a low-level protocol called tcp, that the computer executes to load data in the user’s web browser.
+
+#### <a name="A11">A1.1</a>: The protocol is open, free and universally implementable
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a1-1-protocol-open-free-universally-implementable/)
+
+To maximise data reuse, the protocol should be free (no-cost) and open (-sourced) and thus globally implementable to facilitate data retrieval. Anyone with a computer and an internet connection can access at least the metadata.
+
+#### <a name="A12">A1.2</a>: The protocol allows for an authentication and authorisation where necessary
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a1-2-protocol-allows-authentication-authorisation-required/)
+
+This is a key, but often misunderstood, element of FAIR. The ‘A’ in FAIR does not necessarily mean ‘open’ or ‘free’. Rather, it implies that one should provide the exact conditions under which the data are accessible. Hence, even heavily protected and private data can be FAIR. Ideally, accessibility is specified in such a way that a machine can automatically understand the requirements, and then either automatically execute the requirements or alert the user to the requirements.
+
+#### <a name="A2">A2</a>: Metadata should be accessible even when the data is no longer available
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/)
+
+Metadata are valuable in and of themselves, when planning research, especially replication studies. Even if the original data are missing, tracking down people, institutions or publications associated with the original research can be extremely useful.
+
+
+## FAIR for mathematics
 
 FAIR Requirement short-hand:
 - **D**: deep,
@@ -249,43 +304,3 @@ For fingerprinting resources, see the [papers](#Papers).
 ## Querying
 
 What kind of querying does the collection support?  Do the queries only use the object data or do they look at the structure of encoded objects directly in some way?
-
-
-# <a name="FAIR">FAIR Principles</a>
-
-See _Turning FAIR into reality_, chapters 1.7, 8.
-
-### Findable 
-
-* F1. (meta)data are assigned a globally unique and persistent identifier 
-* F2. data are described with rich metadata (defined by R1 below)
-* F3. metadata clearly and explicitly include the identifier of the data it describes
-* F4. (meta)data are registered or indexed in a searchable resource
-
-Data are Findable when they are described by sufficiently rich metadata and registered or indexed in a searchable resource that is known and accessible to potential users. Additionally, a unique and persistent identifier should be assigned such that the data can be unequivocally referenced and cited in research communications. The identifier enables persistent linkages to be established between the data, metadata and other related materials in order to assist data discovery and reuse. Related materials may include the code or models necessary to use the data, research literature that provides further insights into the creation and interpretation of the data and other related information.
-
-### Accessible
-
-* A1. (meta)data are retrievable by their identifier using a standardized communications protocol
-    1. the protocol is free, open and universally implementable
-    1. the protocol allows for an authentication and authorization procedure, where necessary
-* A2. metadata are accessible, even when the data are no longer available
-
-Accessible data objects can be obtained by humans and machines upon appropriate authorisation and through a well-defined and universally implementable protocol. In other words, anyone with a computer and an Internet connection should be able to access at least the metadata. It is important to emphasise that Accessible in FAIR does not mean Open without constraint. Accessibility means that the human or machine is provided - through metadata - with the precise conditions by which the data are accessible13 and that the mechanisms and technical protocols for data access are implemented such that the data and/or metadata can be accessed and used at scale, by machines, across the web.
-
-### Interoperable
-
-* I1. (meta)data use a formal, accessible, shared, and broadly applicable language for knowledge representation
-* I2. (meta)data uses vocabularies that follow FAIR principles
-* I3. (meta)data include qualified references to other (meta)data
-
-Interoperable data and metadata are described in the FAIR principles as those that use a formal, accessible, shared, and broadly applicable language for knowledge representation. They use vocabularies which themselves follow the FAIR principles, and they include qualified references to other data or metadata. What this describes is semantic interoperability. In other words, the data are described using normative and community recognised specifications, vocabularies and standards that determine the precise meaning of concepts and qualities that the data represent. It is this that allows the data to be ‘machine-actionable’ so that the values for a set of attributes can be scrutinised across a vast array of data sets in the sound knowledge that the attributes being measured or represented are indeed the same. Interoperability is an essential feature in the value and usability of data. It is not only semantics but also technical and legal interoperability. Technical interoperability means that the data and related information is encoded using a standard that can be read on all applicable systems. In FAIR, legal interoperability falls under the principle that data should be ‘Reusable’.
-
-### Reusable
-
-* R1. (meta)data are richly described with a plurality of accurate and relevant attributes
-    1. (meta)data are released with a clear and accessible data usage license
-    2. (meta)data are associated with data provenance
-    3. (meta)data meet domain relevant community standards
-
-For data to be Reusable, the FAIR principles reassert the need for rich metadata and documentation that meet relevant community standards and provide information about provenance. This covers reporting how data was created (e.g. survey protocols, experimental processes, information about sensor calibration and location) and information about data reduction or transformation processes to make data more usable, understandable or ‘science-ready’. As shown in the example of the DOBES case study (Fig. 3), open community-endorsed formats also play a key role in reusability. The ability of humans and machines to assess and select data on the basis of criteria relating to provenance information is essential to data reuse, especially at scale. Reusability also requires that the data be released with a ‘clear and accessible data usage license’: in other words, the conditions under which the data can be used should be transparent to both humans and machines.

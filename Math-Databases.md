@@ -66,7 +66,7 @@ The database interfaces should make accessing definitions of concepts and furthe
 The database should have at least a basic search (filter) functionality for objects
 1. **User-friendly**  
 The database should provide suitable interfaces.  This means
-    1. simple, intuitive and easily accessible interfaces for casual users (it should avoid exposing the casual user to low level interfaces, such as Python, SageMath, SQL, \ldots),
+    1. simple, intuitive and easily accessible interfaces for casual users (it should avoid exposing the casual user to low level interfaces, such as Python, SageMath, SQL, ...),
     1. making usage easy or easier for power users.
 
 # <a name="Requirements2">Updated Requirements</a>

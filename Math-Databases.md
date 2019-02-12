@@ -32,6 +32,8 @@ Unsorted resources:
 
 ### [Updated Requirements](#Requirements2)
 
+#### [FAIR](#FAIR)
+
 ### [Contents](#SurveyContents)
 
 ### [Collection features, classification](#Features)

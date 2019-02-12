@@ -83,7 +83,7 @@ The descriptions of the principles are short excerpts from [GO FAIR](https://www
 
 #### <a name="F1">F1</a>: (Meta)data are assigned globally unique and persistent identifiers
 
-**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/)
+**Levels:** dataset, datum, metadata; [F1 at GO FAIR](https://www.go-fair.org/fair-principles/f1-meta-data-assigned-globally-unique-persistent-identifiers/)
 
 Globally unique and persistent identifiers remove ambiguity in the meaning of your published data by assigning a unique identifier to every element of metadata and every concept/measurement in your dataset.
 
@@ -101,7 +101,7 @@ The metadata and the dataset they describe are usually separate files. The assoc
 
 #### <a name="F4">F4</a>: (Meta)data are registered or indexed in a searchable resource
 
-**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/)
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f4-metadata-registered-indexed-searchable-resource/)
 
 The metadata and the dataset they describe are usually separate files. The association between a metadata file and the dataset should be made explicit by mentioning a dataset’s globally unique and persistent identifier in the metadata.
 

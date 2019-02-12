@@ -129,6 +129,52 @@ This is a key, but often misunderstood, element of FAIR. The ‘A’ in FAIR doe
 
 Metadata are valuable in and of themselves, when planning research, especially replication studies. Even if the original data are missing, tracking down people, institutions or publications associated with the original research can be extremely useful.
 
+### <a name="I">Interoperable</a>
+
+#### <a name="I1">I1</a>: (Meta)data use a formal, accessible, shared, and broadly applicable language for knowledge representation
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/i1-metadata-use-formal-accessible-shared-broadly-applicable-language-knowledge-representation/)
+
+Humans should be able to exchange and interpret each other’s data (so preferably do not use dead languages). But this also applies to computers, meaning that data that should be readable for machines without the need for specialised or ad hoc algorithms, translators, or mappings.
+
+#### <a name="I2">I2</a>: (Meta)data use vocabularies that follow the FAIR principles
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/f2-data-described-rich-metadata/)
+
+The controlled vocabulary used to describe datasets needs to be documented and resolvable using globally unique and persistent identifiers. This documentation needs to be easily findable and accessible by anyone who uses the dataset.
+
+#### <a name="I3">I3</a>: (Meta)data include qualified references to other (meta)data
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/i3-metadata-include-qualified-references-metadata/)
+
+A qualified reference is a cross-reference that explains its intent. For example, X is regulator of Y is a much more qualified reference than X is associated with Y, or X see also Y. The goal therefore is to create as many meaningful links as possible between (meta)data resources to enrich the contextual knowledge about the data, balanced against the time/energy involved in making a good data model. To be more concrete, you should specify if one dataset builds on another data set, if additional datasets are needed to complete the data, or if complementary information is stored in a different dataset.
+
+### <a name="R">Reusable</a>
+
+#### <a name="R1">R1</a>: (Meta)data are richly described with a plurality of accurate and relevant attributes
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/r1-metadata-richly-described-plurality-accurate-relevant-attributes/)
+
+It will be much easier to find and reuse data if there are many labels are attached to the data. Principle R1 is related to F2, but R1 focuses on the ability of a user (machine or human) to decide if the data is actually USEFUL in a particular context.
+
+#### <a name="R11">R1.1</a>: (Meta)data are released with a clear and accessible data usage license
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/)
+
+Under **I**, we covered elements of technical interoperability. R1.1 is about legal interoperability. What usage rights do you attach to your data? This should be described clearly. Ambiguity could severely limit the reuse of your data by organisations that struggle to comply with licensing restrictions. Clarity of licensing status will become more important with automated searches involving more licensing considerations. The conditions under which the data can be used should be clear to machines and humans.
+
+#### <a name="R12">R1.2</a>: (Meta)data are associated with detailed provenance
+
+**Levels:** metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/)
+
+For others to reuse your data, they should know where the data came from (i.e., clear story of origin/history, see R1), who to cite and/or how you wish to be acknowledged. Include a description of the workflow that led to your data: Who generated or collected it? How has it been processed? Has it been published before? Does it contain data from someone else that you may have transformed or completed? Ideally, this workflow is described in a machine-readable format.
+
+#### <a name="R13">R1.3</a>: (Meta)data meet domain-relevant community standards
+
+**Levels:** dataset, datum, metadata; [more at GO FAIR](https://www.go-fair.org/fair-principles/r1-3-metadata-meet-domain-relevant-community-standards/)
+
+It is easier to reuse data sets if they are similar: same type of data, data organised in a standardised way, well-established and sustainable file formats, documentation (metadata) following a common template and using common vocabulary. If community standards or best practices for data archiving and sharing exist, they should be followed.
+
 
 ## FAIR for mathematics
 

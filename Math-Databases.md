@@ -195,12 +195,21 @@ It will be much easier to find and reuse data if there are many labels are attac
 [R1.1 at GO FAIR](https://www.go-fair.org/fair-principles/r1-1-metadata-released-clear-accessible-data-usage-license/)
 
 Under **I**, we covered elements of technical interoperability. R1.1 is about legal interoperability. What usage rights do you attach to your data? This should be described clearly. Ambiguity could severely limit the reuse of your data by organisations that struggle to comply with licensing restrictions. Clarity of licensing status will become more important with automated searches involving more licensing considerations. The conditions under which the data can be used should be clear to machines and humans.
+- **Dataset:** The dataset is released with a clear and accessible data usage license.
+- **Metadata**: The metadata is released with a clear and accessible data usage license.
+
+**Notes.** This is under the assumption that the data inherit the dataset license.
 
 #### <a name="R12">R1.2</a>: (Meta)data are associated with detailed provenance
 
 [R1.2 at GO FAIR](https://www.go-fair.org/fair-principles/r1-2-metadata-associated-detailed-provenance/)
 
 For others to reuse your data, they should know where the data came from (i.e., clear story of origin/history, see R1), who to cite and/or how you wish to be acknowledged. Include a description of the workflow that led to your data: Who generated or collected it? How has it been processed? Has it been published before? Does it contain data from someone else that you may have transformed or completed? Ideally, this workflow is described in a machine-readable format.
+- **Dataset:** The dataset is associated with detailed provenance.
+- **Datum:** The data are associated with detailed provenance.
+- **Metadata**: The metadata are associated with detailed provenance.
+
+**Notes.** In most cases the value at R1.1 for data will just get copied over from the value for the dataset.
 
 #### <a name="R13">R1.3</a>: (Meta)data meet domain-relevant community standards
 

@@ -1,4 +1,13 @@
-# Setup
+# Links
 
-TODO
+* Demos: [Joe](http://joe.discretezoo.xyz), [Mathilde](http://mathilde.discretezoo.xyz)
+* [Generator code](https://github.com/UniFormal/MMT/tree/devel/src/mmt-lf/src/info/kwarc/mmt/sql)
+* [Schema independent code](https://github.com/DiscreteZOO/Web-MBGen-Generated)
+
+# Setup a schema declaration and run MBGen
+
+1. Setup [MMT](https://uniformal.github.io/doc/setup/),
+2. Initialize a new archive with a dependency on `MDDL`,
+3. Write the schema theory or theories (described [here](https://kwarc.info/people/mkohlhase/submit/cicm19-MDH.pdf)),
+4. Run MBGen.
 

@@ -9,7 +9,8 @@ documentation (installation, configuration, contributing) see the
 2.  MathHub Content
     1.  [[FlexiForms|FlexiForms]]
     2.  [[Surface Formats|surface-formats]]
-    3.  [[Content Areas|contentareas]]
+    3. [[Mathematical Data|MathData]]
+    4.  [[Content Areas|contentareas]]
 3.  [[MathHub Functionality|functionality]]
     1.  [[Dissemination|dissemination]]
     2.  [[Interoperability|interoperability]]

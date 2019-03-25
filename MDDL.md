@@ -7,6 +7,6 @@ The MDDL allows mathematical data set creators to describe the meaning of mathem
 - **schema theories** that bind all of them together, and provide metadata-based hints for infrastruture generation. 
 
 All of these are regular flexiformal theories, that can make use of the existing MathHub libraries. Consequently, a **mathematical data colletion** consists of a [[MathHub Library|libaries]] with 
-- archives (usually called _DS_`-mddl`, where _DS_ is the name of the respective data set in the collection) for the schema theories
-- archives _DS_`-vt` for the virtual theories generated from _DS_`-mddl`.  
+- **MDDL archives** (usually called _DS_`-mddl`, where _DS_ is the name of the respective data set in the collection) for the schema theories
+- **VT archives** _DS_`-vt` for the virtual theories generated from _DS_`-mddl`.  
  

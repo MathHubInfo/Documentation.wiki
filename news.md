@@ -2,7 +2,7 @@
 
 MathHub has a [news feed](http://mathhub.info/News/) and we need to keep the news flowing on this.
 
-Technically, posts are stored as Markdown files in the [MathHub News Repository](http://github.com/MathHubInfo/News/), from which we export a [JSON file](https://mathhub.info/news.json), which is in turn shown by the MathHub FrontEnd. 
+Technically, posts are stored as Markdown files in the [MathHub News Repository](http://github.com/MathHubInfo/News/), from which we export a [JSON file](https://mathhub.info/news.json), which is in turn shown by the [MathHub FrontEnd](https://mathhub.info). 
 
 Here is how to make a post:
 

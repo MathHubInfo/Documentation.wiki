@@ -10,4 +10,4 @@ All of these are regular flexiformal theories, that can make use of the existing
 - **MDDL archives** for the schema theories. The main one is usually just called `mddl`.
 - **VT archives** for the virtual theories generated from the `mddl` archive, the main one is usually called `vt`   
  
-An example of a MDDL-based schema collection can be seen in MathHub ([MDDL](https://gl.mathhub.info/symmetric-objects/mddl), [VT](https://gl.mathhub.info/symmetric-objects/vt), and the [generated data collection _Symmetric Objects_](https://mathhub.info/library/group?id=symmetric-objects)
+An example of a MDDL-based schema collection can be seen in MathHub ([MDDL](https://gl.mathhub.info/symmetric-objects/mddl), [VT](https://gl.mathhub.info/symmetric-objects/vt), and the [generated data collection _Symmetric Objects_](https://mathhub.info/library/group?id=symmetric-objects))

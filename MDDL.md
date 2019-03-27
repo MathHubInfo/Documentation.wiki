@@ -7,6 +7,7 @@ The MDDL allows mathematical data set creators to describe the meaning of mathem
 - **schema theories** that bind all of them together, and provide metadata-based hints for infrastruture generation. 
 
 All of these are regular flexiformal theories, that can make use of the existing MathHub libraries. Consequently, a **mathematical data colletion** consists of a [[MathHub Library|libraries]] with 
-- **MDDL archives** (usually called _DS_`-mddl`, where _DS_ is the name of the respective data set in the collection) for the schema theories
-- **VT archives** _DS_`-vt` for the virtual theories generated from _DS_`-mddl`.  
+- **MDDL archives** for the schema theories. The main one is usually just called `mddl`.
+- **VT archives** for the virtual theories generated from the `mddl` archive, the main one is usually called `vt`   
  
+An example of a MDDL-based schema collection can be seen in MathHub ([MDDL](https://gl.mathhub.info/symmetric-objects/mddl), [VT](https://gl.mathhub.info/symmetric-objects/vt), and the [generated data collection _Symmetric Objects_](https://mathhub.info/library/group?id=symmetric-objects)

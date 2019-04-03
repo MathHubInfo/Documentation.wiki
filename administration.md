@@ -2,6 +2,7 @@
 
 Here we document the workflows of [MathHub](http:/mathhub.info)
 administrators, i.e. users who have [rights to Mathhub admin](http://mathhub.info/admin).
+We assume that the admins are familiar with the [MMT system](https://uniformal.github.io/doc/) our main knowledge management system and basic [GIT](https://git-scm.com/) workflows. We will concentrate on MathHub-specific workflows here. 
 
 ### 1\. Adding a new [[MathHub Library|libraries]] or [[Data Collection|datacollections]]
 

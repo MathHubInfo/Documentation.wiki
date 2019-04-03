@@ -26,6 +26,6 @@ Make sure that you have a well-configured MathHub Library, i.e. a group on
    git commit -am're-generated'
    git push
    ```
-6. Wait for MathHub to notice the push.  
+6. Wait for MathHub to notice the push (you need to talk to a MathHub admin for that). 
 
 ### 3. [posting news](news)

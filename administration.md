@@ -16,6 +16,10 @@ Make sure that you have a well-configured MathHub Library, i.e. a group on
 [make a repository](https://gl.kwarc.info/projects/new) to make it a [[valid math archive|math-archives]] you need to 
 1. create a file `META-INF/MANIFEST.MF` file which has `title`, `teaser`,`description`, and `responsible` fields.
 2. add a short description as a HTML paragraph (`<p>` as the top element) in `META-INF/desc.html`
-3. create a `source` subdirectory. All files should be here. MMT will generate other sister directories with generate data when it builds the contents. 
+3. create a `source` subdirectory. All files you will write (e.g. in MMT surface syntax or sTeX) should be here. 
+4. build the archive, either via one of [our MMT IDEs](https://uniformal.github.io/doc/applications/ides.html) or from the [MMT shell](https://uniformal.github.io/doc/applications/ides.html) via `build <archive> <source>-omdoc`, where `<archive>` is the full archive name (e.g. `HelloWorld/MMT`) and `<source>` is the source format (e.g. `mmt` for MMT surface syntax or `stex` for sTeX).  MMT will generate various sister directories to `source` with generated data.
+5. add, commit, and push the `content`, `relational`, and `narration` directories to the archive.
+   From a shell: `git add content relational narration; git commit -am're-generated'; git push`
+6. Wait for MathHub to notice the push.  
 
 ### 3. [posting news](news)

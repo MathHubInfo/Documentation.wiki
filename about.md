@@ -15,7 +15,7 @@ MathHub.info aims to drive down the cost of flexiformalization further by provid
 
   - [versioned hosting of mathematical data, knowledge, and documuments](https://gl.mathhub.info),
   - a community for sharing tools, results, and projects,
-  - an online and offline authoring and document development infrastructure, and
+  - an [[online and offline authoring and document development infrastructure|authoring]], and
   - GIT repositories ([[public and private escrow|ip]]) for mathematical documentation projects
 
 The FlexiForms on MathHub.info can be accessed via [Libraries](https://mathhub.info/#/library/) in the navigation menu.

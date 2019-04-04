@@ -15,4 +15,4 @@ the
 The online interface is intended for casual or in-place editing of
 [MathHub](https://MathHub.info) contents, while the offline workflow is for
 power-users. The two workflows are coordinated by GIT-based distribution facilities (see
-the [[MathHub architecture|architecture]] for a discussion).
+the pages for [[MathHub architecture|architecture]] and [[change management|build-system]] for a discussion).

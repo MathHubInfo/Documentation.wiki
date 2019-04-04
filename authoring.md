@@ -4,7 +4,7 @@ All [MathHub.info](https://mathhub.info) content is versioned via
 [GIT](http://www.git-scm.org) on http://gl.mathhub.info using the GitLab
 repository/project manager.
 
-Authors can manage their [[flexiforms|FlexiForms]] either via
+[[MathHub contributors|roles]] can manage their [[flexiforms|FlexiForms]] either via
 the
 
 1.  [[online interface|online-authoring]] for direct

@@ -25,6 +25,13 @@ It would make sense to look at MathOverflow posts with keywords such as [databas
 Unsorted resources:
 * [Manifold atlas](http://www.map.mpim-bonn.mpg.de/Main_Page) (possibly contains a collection of manifolds?)
 * [Number theory calculator sites/tables](http://www.numbertheory.org/ntw/N1.html)
+* [Design Theory](http://www.maths.qmul.ac.uk/~lsoicher/designtheory.org/)
+* [SuiteSparse](https://sparse.tamu.edu/)
+
+#### Miscelaneous
+
+* [Software Heritage](https://www.softwareheritage.org/)
+* [Oberwolfach References on Mathematical Software](https://orms.mfo.de/)
 
 ## <a name="Index">Index</a>
 

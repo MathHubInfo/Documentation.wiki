@@ -23,7 +23,7 @@ pipelines, triggers them, parses the generated log files, aggregates the error a
 messages, and presents them to the user.
 
 ## Managed Content
-Recall that [[MathHub archives|math-archives]] contain a `source` dimension, a subdir with files in the [[surface formats|surfaceformats]] and various others derived from that (**generated content**). The sole purpose of the build system is to derive and update the generated content from the sources. There are multiple ways of doing that. MathHub adopts a potentially distributed build architecture that uses the [[MathHub archives|math-archives]] as the hub and [GIT](https://git-scm.com) as the distribution mechanism. 
+Recall that [[MathHub archives|math-archives]] contain a `source` dimension, a subdir with files in the [[surface formats|surface-formats]] and various others derived from that (**generated content**). The sole purpose of the build system is to derive and update the generated content from the sources. There are multiple ways of doing that. MathHub adopts a potentially distributed build architecture that uses the [[MathHub archives|math-archives]] as the hub and [GIT](https://git-scm.com) as the distribution mechanism. 
 
 In a nutshell, generated content is pushed to the [[MathHub archives|math-archives]] (without keeping history), and can be pulled by anyone - including the MathHub system itself: the [MathHub.info portal](http://mathhub.info) always displays the current status of the [[MathHub archives|math-archives]].
 

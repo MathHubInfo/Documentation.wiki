@@ -17,9 +17,18 @@ For other ways of contacting me, see [my FAU page](https://kwarc.info/people/kbe
 
 Possibly more could be found on [EUDAT](https://b2share.eudat.eu/).
 
-There is also a relevant MathOverflow thread on [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)
+#### MathOverflow
 
-It would make sense to look at MathOverflow posts with keywords such as [database](https://mathoverflow.net/search?q=database).
+* Timothy Gowers asked [What could be some potentially useful mathematical databases](https://mathoverflow.net/questions/68442/what-could-be-some-potentially-useful-mathematical-databases)
+
+* Gordon Royle asked [What are some early examples of creation of lists / catalogues of (particularly) combinatorial objects?](https://mathoverflow.net/questions/47044/what-are-some-early-examples-of-creation-of-lists-catalogues-of-particularly)
+
+Look for keywords such as
+[atlas](https://mathoverflow.net/search?q=atlas),
+[census](https://mathoverflow.net/search?q=census),
+[collection](https://mathoverflow.net/search?q=collection),
+[database](https://mathoverflow.net/search?q=database),
+
 * [Database of simplicial polytopes/spheres](https://mathoverflow.net/questions/218316/database-of-simplicial-polytopes-spheres?rq=1)
 
 Unsorted resources:
@@ -32,6 +41,7 @@ Unsorted resources:
 
 * [Software Heritage](https://www.softwareheritage.org/)
 * [Oberwolfach References on Mathematical Software](https://orms.mfo.de/)
+* [The Open Graph Archive: A Community-Driven Effort](https://arxiv.org/abs/1109.1465) (discontinued)
 
 ## <a name="Index">Index</a>
 

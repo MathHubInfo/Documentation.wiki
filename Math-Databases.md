@@ -36,6 +36,7 @@ Unsorted resources:
 * [Number theory calculator sites/tables](http://www.numbertheory.org/ntw/N1.html)
 * [Design Theory](http://www.maths.qmul.ac.uk/~lsoicher/designtheory.org/)
 * [SuiteSparse](https://sparse.tamu.edu/)
+* [Distributome](http://www.distributome.org/)
 
 #### Miscelaneous
 

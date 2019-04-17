@@ -305,6 +305,7 @@ http://magma.maths.usyd.edu.au/magma/download/db/
 
 #### 2. Overview of data libraries in GAP
 http://www.gap-system.org/Datalib/datalib.html
+- https://simpcomp-team.github.io/simpcomp/ comes with an extensive library of known triangulations of manifolds
 
 #### 3. SageMath databases
 http://doc.sagemath.org/html/en/reference/databases/index.html

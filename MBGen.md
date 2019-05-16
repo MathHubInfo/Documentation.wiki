@@ -1,6 +1,6 @@
 # Links
 
-* Demos: [Joe](http://joe.discretezoo.xyz), [Mathilde](http://mathilde.discretezoo.xyz)
+* Demos: [Joe](http://joe.discretezoo.xyz), [Jane](http://jane.discretezoo.xyz), [Mathilde](http://mathilde.discretezoo.xyz)
 * [Generator code](https://github.com/UniFormal/MMT/tree/devel/src/mmt-lf/src/info/kwarc/mmt/sql)
 * [Schema independent code](https://github.com/DiscreteZOO/Web-MBGen-Generated)
 
@@ -11,3 +11,6 @@
 3. Write the schema theory or theories (described [here](https://kwarc.info/people/mkohlhase/submit/cicm19-MDH.pdf)),
 4. Run MBGen.
 
+# Notes
+
+1. New filters should probably wait until after the move to Django.

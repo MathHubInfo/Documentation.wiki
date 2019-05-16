@@ -14,3 +14,7 @@
 # Notes
 
 1. New filters should probably wait until after the move to Django.
+
+# Development
+
+1. Project level issues in the [project board](https://github.com/orgs/MathHubInfo/projects/1)

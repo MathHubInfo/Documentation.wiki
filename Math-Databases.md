@@ -44,6 +44,11 @@ Unsorted resources:
 * [Oberwolfach References on Mathematical Software](https://orms.mfo.de/)
 * [The Open Graph Archive: A Community-Driven Effort](https://arxiv.org/abs/1109.1465) (discontinued)
 
+### Other kinds of mathematical data
+
+* [The TPTP Problem Library for Automated Theorem Proving](http://tptp.org/)
+* SMTPlib
+
 ## <a name="Index">Index</a>
 
 ### [Database Requirements](#Requirements)

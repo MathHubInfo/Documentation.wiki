@@ -48,6 +48,7 @@ Unsorted resources:
 * [Cantor's Attic](http://cantorsattic.info/Cantor%27s_Attic) - a comprehensive resource of information about all notions of mathematical infinity
 * [Complexity ZOO](https://complexityzoo.uwaterloo.ca)
 * [A compendium of NP optimization problems](http://www.nada.kth.se/~viggo/problemlist/compendium.html)
+* [Graph Classes](http://www.graphclasses.org)
 
 ### Other kinds of mathematical data
 

@@ -43,6 +43,7 @@ Unsorted resources:
 * [Software Heritage](https://www.softwareheritage.org/)
 * [Oberwolfach References on Mathematical Software](https://orms.mfo.de/)
 * [The Open Graph Archive: A Community-Driven Effort](https://arxiv.org/abs/1109.1465) (discontinued)
+* [Inverse Symbolic Calculator](http://wayback.cecm.sfu.ca/projects/ISC/ISCmain.html), [Inverse Symbolic Calculator Plus](https://isc.carma.newcastle.edu.au/)
 
 ### Other kinds of mathematical data
 

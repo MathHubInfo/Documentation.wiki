@@ -37,6 +37,7 @@ Unsorted resources:
 * [Design Theory](http://www.maths.qmul.ac.uk/~lsoicher/designtheory.org/)
 * [SuiteSparse](https://sparse.tamu.edu/)
 * [Distributome](http://www.distributome.org/)
+* [The Multiply Perfect Numbers Page](http://wwwhomes.uni-bielefeld.de/achim/mpn.html)
 
 #### Miscelaneous
 

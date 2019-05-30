@@ -44,6 +44,9 @@ Unsorted resources:
 * [Oberwolfach References on Mathematical Software](https://orms.mfo.de/)
 * [The Open Graph Archive: A Community-Driven Effort](https://arxiv.org/abs/1109.1465) (discontinued)
 * [Inverse Symbolic Calculator](http://wayback.cecm.sfu.ca/projects/ISC/ISCmain.html), [Inverse Symbolic Calculator Plus](https://isc.carma.newcastle.edu.au/)
+* [Cantor's Attic](http://cantorsattic.info/Cantor%27s_Attic) - a comprehensive resource of information about all notions of mathematical infinity
+* [Complexity ZOO](https://complexityzoo.uwaterloo.ca)
+* [A compendium of NP optimization problems](http://www.nada.kth.se/~viggo/problemlist/compendium.html)
 
 ### Other kinds of mathematical data
 

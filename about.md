@@ -13,7 +13,7 @@ bargain between machine support and formalization costs.
 
 MathHub.info aims to drive down the cost of flexiformalization further by providing
 
-  - [versioned hosting of mathematical data, knowledge, and documuments](https://gl.mathhub.info),
+  - [versioned hosting of mathematical data, knowledge, and documents](https://gl.mathhub.info),
   - a community for sharing tools, results, and projects,
   - an [[online and offline authoring and document development infrastructure|authoring]], and
   - GIT repositories ([[public and private escrow|ip]]) for mathematical documentation projects

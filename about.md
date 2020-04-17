@@ -1,0 +1,1 @@
+Documentation has moved  [here](https://docs.mathhub.info/legacy/about)
